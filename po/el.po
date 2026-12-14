@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2026-11-13 12:19+0000\n"
-"PO-Revision-Date: 2026-11-21 11:54+0000\n"
+"PO-Revision-Date: 2026-12-11 14:45+0000\n"
 "Last-Translator: Dimitris Spentzos <Unknown>\n"
 "Language-Team: Greek <el@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:00+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:48+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
 #: src/AppConsole.vala:630
 #, c-format
@@ -24,7 +24,7 @@ msgid ""
 "Press ENTER to continue..."
 msgstr ""
 "\n"
-"Πατήστε ENTER για να συνεχίσετε…"
+"Πατήστε ENTER για να συνεχίσετε..."
 
 #: src/Core/SnapshotRepo.vala:556
 #, c-format
@@ -144,8 +144,8 @@ msgid ""
 msgstr ""
 "Όλα τα αρχεία αντιγράφονται κατά την δημιουργία του πρώτου στιγμιότυπου. Τα "
 "επόμενα στιγμιότυπα είναι αυξητικά. Για τα αμετάβλητα αρχεία θα "
-"χρησιμοποιούνται σύνδεσμοι (hard link) προς τα αντίστοιχα αρχεία από "
-"προηγούμενα στιγμιότυπα, αν είναι διαθέσιμα."
+"χρησιμοποιούνται σκληροί σύνδεσμοι προς τα αντίστοιχα αρχεία από προηγούμενα "
+"στιγμιότυπα, εφόσον είναι διαθέσιμα."
 
 #: src/Gtk/RestoreDeviceBox.vala:486
 msgid ""
@@ -156,7 +156,7 @@ msgid ""
 "Either select a non-encrypted device for boot directory or select a non-"
 "encrypted device for root filesystem."
 msgstr ""
-"Μια κρυπτογραφημένη συσκευή έχει επιλεγεί για το ριζικό σύστημα αρχείων (/). "
+"Μια κρυπτογραφημένη συσκευή έχει επιλεχθεί για το σύστημα αρχείων ρίζας (/). "
 "Ο κατάλογος εκκίνησης (/ boot) πρέπει να είναι προσαρτημένος σε μια μη "
 "κρυπτογραφημένη συσκευή για να μπορέσει το σύστημα να εκκινηθεί με "
 "επιτυχία.\n"
@@ -170,15 +170,15 @@ msgstr "Ένα άλλο παράθυρο του Timeshift δημιουργεί �
 
 #: src/Utility/AppLock.vala:49
 msgid "Another instance of this application is running"
-msgstr "Η εφαρμογή ήδη εκτελείται"
+msgstr "Μια άλλη διεργασία της εφαρμογής εκτελείται ήδη"
 
 #: src/Core/Main.vala:274
 msgid "Another instance of timeshift is currently running!"
-msgstr "Το Timeshift ήδη εκτελείται!"
+msgstr "Μια άλλη διεργασία του Timeshift εκτελείται αυτήν τη στιγμή!"
 
 #: src/AppConsole.vala:390
 msgid "Answer YES to all confirmation prompts"
-msgstr "Απαντήστε ΝΑΙ σε όλες τις υποδείξεις επιβεβαίωσης"
+msgstr "Απαντήστε ΝΑΙ σε όλες τις προτροπές επιβεβαίωσης"
 
 #: src/Core/Main.vala:3519
 msgid "App config loaded"
@@ -202,11 +202,11 @@ msgstr "Η εφαρμογή θα κλείσει."
 
 #: src/Gtk/MainWindow.vala:558
 msgid "Are you sure you want to delete this snapshot?"
-msgstr "Είστε βέβαιοι ότι θέλετε να διαγράψετε αυτό το στιγμιότυπο;"
+msgstr "Θέλετε σίγουρα να διαγράψετε αυτό το στιγμιότυπο;"
 
 #: src/Gtk/MainWindow.vala:319
 msgid "Available"
-msgstr "Διαθέσιμο"
+msgstr "Διαθέσιμα"
 
 #: src/Gtk/SnapshotBackendBox.vala:95
 msgid "BTRFS"
@@ -214,7 +214,7 @@ msgstr "BTRFS"
 
 #: src/Gtk/SnapshotBackendBox.vala:174
 msgid "BTRFS Snapshots"
-msgstr "Στυγμιότυπα BTRFS"
+msgstr "Στιγμιότυπα BTRFS"
 
 #: src/Core/Main.vala:2310 src/Core/Main.vala:2314
 msgid "BTRFS device is not mounted"
@@ -236,9 +236,9 @@ msgid ""
 "failures."
 msgstr ""
 "Τα στιγμιότυπα BTRFS αποθηκεύονται στον ίδιο δίσκο από τον οποίο "
-"δημιουργούνται. Εάν ο δίσκος συστήματος αποτύχει, τα στιγμιότυπα θα χαθούν "
+"δημιουργούνται. Εάν ο δίσκος συστήματος αστοχήσει, τα στιγμιότυπα θα χαθούν "
 "μαζί με το σύστημα. Αποθηκεύστε τα στιγμιότυπα σε έναν εξωτερικό δίσκο σε "
-"λειτουργία RSYNC για να αποφύγετε τα σφάλματα του δίσκου."
+"λειτουργία RSYNC για να προστατευτείτε από τυχόν σφάλματα του δίσκου."
 
 #: src/Gtk/SetupWizardWindow.vala:90
 msgid "Backend"
@@ -258,7 +258,7 @@ msgstr "Δεν καθορίστηκε συσκευή αντιγράφων ασφ
 
 #: src/Gtk/RestoreExcludeBox.vala:91
 msgid "Bittorrent Clients"
-msgstr "Πρόγραμμα Bittorrent"
+msgstr "Προγράμματα Bittorrent"
 
 #: src/Gtk/SnapshotListBox.vala:299 src/Core/Tags.vala:38
 msgid "Boot"
@@ -270,7 +270,7 @@ msgstr "Δεν επιλέχθηκε συσκευή εκκίνησης"
 
 #: src/Core/Main.vala:1177
 msgid "Boot snapshot failed!"
-msgstr "Απέτυχε η λήψη στιγμιότυπου εκκίνησης!"
+msgstr "Αποτυχία στιγμιότυπου εκκίνησης!"
 
 #: src/Gtk/ScheduleBox.vala:129
 msgid ""
@@ -281,15 +281,15 @@ msgstr ""
 
 #: src/Core/Main.vala:1158
 msgid "Boot snapshots are enabled"
-msgstr "Ενεργοποιήθηκαν τα στιγμιότυπα εκκίνησης"
+msgstr "Τα στιγμιότυπα εκκίνησης είναι ενεργοποιημένα"
 
 #: src/Gtk/BootOptionsWindow.vala:46
 msgid "Bootloader Options"
-msgstr "Επιλογές εκκινητή"
+msgstr "Επιλογές φορτωτή εκκίνησης"
 
 #: src/Gtk/RestoreDeviceBox.vala:402
 msgid "Bootloader Options (Advanced)"
-msgstr "Επιλογές εκκινητή (προχωρημένες)"
+msgstr "Επιλογές φορτωτή εκκίνησης (σύνθετες)"
 
 #: src/Gtk/MainWindow.vala:166
 msgid "Browse"
@@ -301,15 +301,15 @@ msgstr "Περιήγηση στα αρχεία"
 
 #: src/Gtk/MainWindow.vala:167
 msgid "Browse selected snapshot"
-msgstr "Περίηγηση σε επιλεγμένα στιγμιότυπα"
+msgstr "Περιήγηση στο επιλεγμένο στιγμιότυπο"
 
 #: src/Core/Main.vala:2776
 msgid "Building file list..."
-msgstr "Δημιουργείται λίστα αρχείων..."
+msgstr "Δημιουργία λίστα αρχείων..."
 
 #: src/Core/Main.vala:1534
 msgid "Calculating required disk space..."
-msgstr "Γίνεται υπολογισμός του απαιτούμενου χώρου στον δίσκο..."
+msgstr "Υπολογισμός του απαιτούμενου χώρου στον δίσκο..."
 
 #: src/Gtk/BackupWindow.vala:182 src/Gtk/RestoreWindow.vala:215
 #: src/Gtk/RestoreWindow.vala:224 src/Gtk/SetupWizardWindow.vala:212
@@ -320,7 +320,7 @@ msgstr "Ακύρωση"
 
 #: src/Gtk/RestoreWindow.vala:230
 msgid "Cancel restore?"
-msgstr "Να ακυρωθεί η επαναφορά;"
+msgstr "Ακύρωση επαναφοράς;"
 
 #: src/Gtk/RestoreWindow.vala:232
 msgid ""
@@ -329,32 +329,33 @@ msgid ""
 "issues. After cancelling, you need to restore another snapshot, to bring the "
 "system to a consistent state. Click Yes to confirm."
 msgstr ""
-"Αν ακυρώσετε την διαδικασία επαναφοράς θα μείνετε με απρόβλεπτο σύστημα. Ο "
-"υπολογιστής σας ίσως δεν εκκινεί ή θα αντιμετωπίζετε διάφορα προβλήματα. "
-"Μετά την ακύρωση θα πρέπει να επαναφέρετε ένα άλλο στιγμιότυπο ώστε να "
-"φέρετε το σύστημά σας σε σταθερή κατάσταση. Για να επιβεβαιώσετε πατήστε Ναι."
+"Η ακύρωση της διαδικασίας επαναφοράς θα αφήσει το σύστημα σε απρόβλεπτη "
+"κατάσταση. Η εκκίνηση του συστήματος ενδέχεται να αποτύχει ή μπορεί να "
+"αντιμετωπίσετε διάφορα προβλήματα. Μετά την ακύρωση, θα πρέπει να "
+"επαναφέρετε ένα άλλο στιγμιότυπο, προκειμένου να φέρετε το σύστημά σας σε "
+"σταθερή κατάσταση. Κάντε κλικ στο «Ναι» για επιβεβαίωση."
 
 #: src/Gtk/MainWindow.vala:544
 msgid "Cannot Delete Live Snapshot"
-msgstr "Δεν μπορούν να διαγραφούν στιγμιότυπα που εκτελούνται"
+msgstr "Αδυναμία διαγραφής εκτελούμενου στιγμιότυπου"
 
 #: src/Gtk/RestoreBox.vala:125 src/Gtk/BackupBox.vala:90
 #: src/Gtk/RsyncLogBox.vala:380 src/Gtk/RsyncLogBox.vala:383
 #: src/Gtk/RsyncLogBox.vala:566 src/Gtk/RsyncLogBox.vala:587
 msgid "Changed"
-msgstr "Τροποποιήθηκε"
+msgstr "Τροποποιήσεις"
 
 #: src/Gtk/RestoreBox.vala:127 src/Gtk/BackupBox.vala:92
 msgid "Changed items:"
-msgstr "Στοιχεία που αλλάχτηκαν:"
+msgstr "Τροποποιημένα στοιχεία:"
 
 #: src/Gtk/RestoreWindow.vala:104
 msgid "Checking Restore Actions (Dry Run)"
-msgstr "Γίνεται έλεγχος των ενεργειών επαναφοράς (δοκιμαστική λειτουργία)"
+msgstr "Έλεγχος ενεργειών επαναφοράς (δοκιμαστική εκτέλεση)"
 
 #: src/Core/Main.vala:3017
 msgid "Checking file systems for errors..."
-msgstr "Γίνεται έλεγχος των συστημάτων αρχείων για σφάλματα"
+msgstr "Έλεγχος συστημάτων αρχείων για σφάλματα..."
 
 #: src/Gtk/RestoreBox.vala:130 src/Gtk/BackupBox.vala:95
 #: src/Gtk/RsyncLogBox.vala:390
@@ -386,7 +387,7 @@ msgstr "Κλωνοποίηση"
 
 #: src/Core/Main.vala:3067
 msgid "Cloning system..."
-msgstr "Γίνεται κλωνοποίηση του συστήματος..."
+msgstr "Κλωνοποίηση συστήματος..."
 
 #: src/Gtk/BackupWindow.vala:173 src/Gtk/RestoreWindow.vala:498
 #: src/Gtk/BootOptionsWindow.vala:103 src/Gtk/DeleteWindow.vala:173
@@ -401,7 +402,7 @@ msgstr "Κλείστε το παράθυρο για έξοδο"
 
 #: src/Core/Main.vala:365
 msgid "Commands listed below are not available on this system"
-msgstr "Οι παρακάτω εντολές δεν είναι διαθέσιμος στο σύστημα αυτό"
+msgstr "Οι παρακάτω εντολές δεν είναι διαθέσιμες σε αυτό το σύστημα"
 
 #: src/Gtk/SnapshotListBox.vala:223
 msgid "Comments (click to edit)"
@@ -410,11 +411,11 @@ msgstr "Σχόλια (κάντε κλικ για επεξεργασία)"
 #: src/Gtk/RestoreBox.vala:74 src/Gtk/RestoreBox.vala:187
 #: src/Core/Main.vala:3060
 msgid "Comparing Files (Dry Run)..."
-msgstr "Σύγκριση αρχείων (δοκιμαστική λειτουργία)"
+msgstr "Σύγκριση αρχείων (δοκιμαστική λειτουργία)..."
 
 #: src/Core/Main.vala:2818
 msgid "Comparing files with rsync..."
-msgstr "Γίνεται σύγκριση αρχείων μέσω rsync..."
+msgstr "Σύγκριση αρχείων με το rsync..."
 
 #: src/Gtk/RestoreFinishBox.vala:50 src/Gtk/RestoreFinishBox.vala:75
 #: src/Gtk/DeleteFinishBox.vala:50 src/Gtk/BackupFinishBox.vala:50
@@ -427,35 +428,35 @@ msgstr "Ολοκληρώθηκε με σφάλματα"
 
 #: src/Gtk/RestoreWindow.vala:109 src/Gtk/RsyncLogBox.vala:87
 msgid "Confirm Actions"
-msgstr "Επιβεβαιώστε τις ενέργειες"
+msgstr "Επιβεβαίωση ενεργειών"
 
 #: src/AppConsole.vala:1122
 #, c-format
 msgid "Continue with restore? (y/n): "
-msgstr "Να συνεχιστεί η επαναφορά; (ν/ό): "
+msgstr "Συνέχεια επαναφοράς; (ν/ο): "
 
 #: src/AppConsole.vala:857 src/AppConsole.vala:1000
 msgid "Could not find device"
-msgstr "Δεν βρέθηκε συσκευή"
+msgstr "Δεν ήταν δυνατή η εύρεση της συσκευής"
 
 #: src/Utility/Device.vala:1344
 #, c-format
 msgid "Could not find file"
-msgstr "Δεν βρέθηκε αρχείο"
+msgstr "Δεν ήταν δυνατή η εύρεση του αρχείου"
 
 #: src/AppConsole.vala:749
 msgid "Could not find snapshot"
-msgstr "Δεν βρέθηκε στιγμιότυπο"
+msgstr "Δεν ήταν δυνατή η εύρεση του στιγμιότυπου"
 
 #: src/Core/Main.vala:3240
 msgid "Could not find system subvolume"
-msgstr "Δεν βρέθηκε δίσκος συστήματος"
+msgstr "Δεν ήταν δυνατή η εύρεση του υποτόμου συστήματος"
 
 #: src/Core/Main.vala:3268
 msgid "Could not find system subvolumes for creating pre-restore snapshot"
 msgstr ""
-"Δεν βρέθηκαν δίσκοι συστήματος για την δημιουργία του στιγμιότυπου "
-"προεπαναφοράς."
+"Δεν ήταν δυνατή  η εύρεση υποτόμων συστήματος για τη δημιουργία του "
+"στιγμιότυπου προεπαναφοράς"
 
 #: src/Gtk/MainWindow.vala:136 src/Gtk/RsyncLogBox.vala:366
 #: src/Gtk/RsyncLogBox.vala:570
@@ -489,11 +490,11 @@ msgstr "Δημιουργία ενός ανά εβδομάδα"
 
 #: src/AppConsole.vala:372
 msgid "Create snapshot (even if not scheduled)"
-msgstr "Δημιουργία στιγμιότυπου (ακόμη και αν δεν είναι στο χρονοδιάγραμμα)"
+msgstr "Δημιουργία στιγμιότυπου (ακόμη κι εκτός προγράμματος)"
 
 #: src/AppConsole.vala:371
 msgid "Create snapshot if scheduled"
-msgstr "Δημιουργία στιγμιότυπου εφόσον είναι στο χρονοδιάγραμμα"
+msgstr "Δημιουργία στιγμιότυπου, εφόσον είναι στο πρόγραμμα"
 
 #: src/Gtk/MainWindow.vala:137
 msgid "Create snapshot of current system"
@@ -504,24 +505,24 @@ msgid ""
 "Create snapshots manually or enable scheduled snapshots to protect your "
 "system"
 msgstr ""
-"Δημιουργείστε στιγμιότυπ χειροκίνητα ή ενεργοποιήστε τα "
-"χρονοπρογραμματισμένα στιγμιότυπα ώστε να προστατέψετε το σύστημά σας"
+"Δημιουργείστε στιγμιότυπα χειροκίνητα ή ενεργοποιήστε τα προγραμματισμένα "
+"στιγμιότυπα, ώστε να προστατέψετε το σύστημά σας"
 
 #: src/Gtk/SnapshotBackendBox.vala:96
 msgid "Create snapshots using BTRFS"
-msgstr "Δημιουργία στιγμιοτύπων με χρήση BTRFS"
+msgstr "Δημιουργία στιγμιότυπων με χρήση BTRFS"
 
 #: src/Gtk/SnapshotBackendBox.vala:78
 msgid "Create snapshots using RSYNC tool and hard-links"
 msgstr ""
-"Δημιουργία στιγμιότυπων με χρήση του εργαλείου RSYNC και συνδέσμων hard-links"
+"Δημιουργία στιγμιότυπων με χρήση του εργαλείου RSYNC και σκληρών συνδέσμων"
 
 #: src/Gtk/RestoreBox.vala:123 src/Gtk/BackupBox.vala:88
 #: src/Gtk/RsyncLogBox.vala:366 src/Gtk/RsyncLogBox.vala:570
 #: src/Gtk/RsyncLogBox.vala:591
 #, c-format
 msgid "Created"
-msgstr "Δημιουργήθηκε"
+msgstr "Δημιουργήθηκαν"
 
 #: src/Core/Snapshot.vala:416
 msgid "Created control file"
@@ -533,11 +534,11 @@ msgstr "Δημιουργήθηκε κατάλογος"
 
 #: src/Core/Main.vala:3290
 msgid "Created pre-restore snapshot"
-msgstr "Δημιουργήθηκε στιγμιότυπο προ-επαναφοράς"
+msgstr "Δημιουργήθηκε στιγμιότυπο προεπαναφοράς"
 
 #: src/Core/Main.vala:1782
 msgid "Created subvolume snapshot"
-msgstr "Δημιουργήθηκε στιγμιότυπο υπομονάδας δίσκου"
+msgstr "Δημιουργήθηκε στιγμιότυπο υποτόμου"
 
 #: src/Gtk/BackupBox.vala:71
 msgid "Creating Snapshot..."
@@ -553,8 +554,7 @@ msgstr "Δημιουργία νέου στιγμιότυπου..."
 
 #: src/Core/Main.vala:3218
 msgid "Creating pre-restore snapshot from system subvolumes..."
-msgstr ""
-"Δημιουργία στιγμιότυπου προ-επαναφοράς από υπομονάδα δίσκου συστήματος"
+msgstr "Δημιουργία στιγμιότυπου προεπαναφοράς από υποτόμους συστήματος..."
 
 #: src/Core/Main.vala:3891
 msgid "Critical Error"
@@ -574,7 +574,7 @@ msgstr "H προγραμματισμένη εργασία υπάρχει ήδη"
 
 #: src/Gtk/MiscBox.vala:94
 msgid "Custom"
-msgstr "Προσαρμοσμένη"
+msgstr "Προσαρμογή"
 
 #: src/Gtk/SnapshotListBox.vala:301 src/Core/Tags.vala:40
 msgid "Daily"
@@ -624,7 +624,7 @@ msgstr "Διαγραφή στιγμιότυπου"
 #: src/Gtk/RsyncLogBox.vala:595
 #, c-format
 msgid "Deleted"
-msgstr "Διαγράφηκε"
+msgstr "Διαγράφηκαν"
 
 #: src/Utility/TeeJee.FileSystem.vala:388
 msgid "Deleted directory"
@@ -633,16 +633,16 @@ msgstr "Διαγράφηκε κατάλογος"
 #: src/Core/Subvolume.vala:179 src/Core/Main.vala:3197 src/Core/Main.vala:3201
 #, c-format
 msgid "Deleted subvolume"
-msgstr "Διαγράφηκε υπομονάδα δίσκου"
+msgstr "Διαγράφηκε υποτόμος"
 
 #: src/Gtk/DeleteBox.vala:58
 msgid "Deleting Snapshots..."
-msgstr "Διαγραφή Στιγμιότυπων..."
+msgstr "Διαγραφή στιγμιότυπων..."
 
 #: src/Core/Subvolume.vala:141
 #, c-format
 msgid "Deleting subvolume"
-msgstr "Διαγραφή υπομονάδας δίσκου"
+msgstr "Διαγραφή υποτόμου"
 
 #: src/Gtk/RestoreExcludeBox.vala:105
 msgid "Deluge, Transmission"
@@ -655,12 +655,12 @@ msgstr "Περιγραφή"
 #: src/Core/Subvolume.vala:217
 #, c-format
 msgid "Destroyed qgroup"
-msgstr "Το qgroup καταστράφηκε"
+msgstr "Καταστράφηκε το qgroup"
 
 #: src/Core/Subvolume.vala:208
 #, c-format
 msgid "Destroying qgroup"
-msgstr "Καταστροφή qgroup"
+msgstr "Καταστροφή του qgroup"
 
 #: src/Gtk/RestoreDeviceBox.vala:97 src/AppConsole.vala:470
 #: src/AppConsole.vala:509 src/AppConsole.vala:557 src/Core/Main.vala:2383
@@ -687,26 +687,28 @@ msgstr "Η συσκευή δεν βρέθηκε"
 #: src/Gtk/BackupDeviceBox.vala:98
 #, c-format
 msgid "Devices displayed above have BTRFS file systems."
-msgstr "Οι συσκευές που εμφανίζονται παραπάνω έχουν σύστημα αρχείων BTRFS"
+msgstr ""
+"Οι συσκευές που εμφανίζονται παραπάνω διαθέτουν σύστημα αρχείων BTRFS."
 
 #: src/Gtk/BackupDeviceBox.vala:105
 #, c-format
 msgid "Devices displayed above have Linux file systems."
-msgstr "Οι συσκευές που εμφανίζονται παραπάνω έχουν συστήματα αρχείων Linux"
+msgstr ""
+"Οι συσκευές που εμφανίζονται παραπάνω διαθέτουν συστήματα αρχείων του Linux."
 
 #: src/Gtk/RestoreDeviceBox.vala:84
 msgid "Devices from which snapshot was created are pre-selected."
-msgstr ""
-"Οι συσκευές για τις οποίες δημιουργήθηκε στιγμιότυπο είναι προεπιλεγμένες"
+msgstr "Προεπιλέγονται οι συσκευές από τις οποίες δημιουργήθηκε στιγμιότυπο."
 
 #: src/AppConsole.vala:335
 msgid "Devices with Linux file systems"
-msgstr "Συσκευές με σύστημα αρχείων Linux"
+msgstr "Συσκευές με συστήματα αρχείων Linux"
 
 #: src/Gtk/BackupDeviceBox.vala:106
 msgid "Devices with Windows file systems are not supported (NTFS, FAT, etc)."
 msgstr ""
-"Δεν υποστηρίζονται συσκευές με Windows συστήματα αρχείων (NTFS, FAT κ.α.)"
+"Δεν υποστηρίζονται συσκευές με συστήματα αρχείων των Windows (NTFS, FAT "
+"κ.λπ.)."
 
 #: src/Gtk/RestoreSummaryBox.vala:64 src/Core/Main.vala:2475
 msgid "Disclaimer"
@@ -723,40 +725,41 @@ msgstr "Διανομή"
 #: src/Gtk/MainWindow.vala:1018
 msgid "Enable scheduled snapshots to protect your system"
 msgstr ""
-"Ενεργοποίηση περιοδικών στιγμιοτύπων για την προστασία του συστήματός σας"
+"Ενεργοποίηση προγραμματισμένων στιγμιότυπων για την προστασία του συστήματός "
+"σας"
 
 #: src/Utility/Device.vala:1490
 msgid "Encrypted Device"
-msgstr "Κρυπτογραφημένη Συσκευή"
+msgstr "Κρυπτογραφημένη συσκευή"
 
 #: src/Gtk/UsersBox.vala:232
 msgid "Encrypted Home Directory"
-msgstr "Κρυπτογραφημένος Αρχικός Κατάλογος"
+msgstr "Κρυπτογραφημένος προσωπικός φάκελος"
 
 #: src/AppConsole.vala:919
 #, c-format
 msgid "Enter device name or number"
-msgstr "Εισάγετε το όνομα ή τον αριθμό της συσκευής"
+msgstr "Εισαγάγετε το όνομα ή τον αριθμό συσκευής"
 
 #: src/AppConsole.vala:700 src/AppConsole.vala:1066
 #, c-format
 msgid "Enter device name or number (a=Abort)"
-msgstr "Εισάγετε το όνομα ή τον αριθμό της συσκευής (a=Aκύρωση)"
+msgstr "Εισαγάγετε το όνομα ή τον αριθμό συσκευής (a=Ματαίωση)"
 
 #: src/Utility/Device.vala:1491
 #, c-format
 msgid "Enter passphrase to unlock '%s'"
-msgstr "Εισάγετε τον κωδικό για να ξεκλειδώσετε το '%s'"
+msgstr "Εισαγάγετε τη φράση πρόσβασης για το ξεκλείδωμα του «%s»"
 
 #: src/AppConsole.vala:777
 #, c-format
 msgid "Enter snapshot number (a=Abort, p=Previous, n=Next)"
 msgstr ""
-"Εισάγετε τον αριθμό του στιγμιοτύπου (a=Ακύρωση, p=Προηγούμενο, n=Επόμενο)"
+"Εισαγάγετε τον αριθμό στιγμιότυπου (a=Ματαίωση, p=Προηγούμενο, n=Επόμενο)"
 
 #: src/Gtk/ExcludeBox.vala:231
 msgid "Enter the pattern to exclude (Ex: *.mp3, *.bak)"
-msgstr "Εισαγάγετε μοτίβο προς εξαίρεση (π.χ. *.mp3, *.bak)"
+msgstr "Εισαγάγετε το μοτίβο προς εξαίρεση (π.χ. *.mp3, *.bak)"
 
 #: src/Gtk/RestoreDeviceBox.vala:520
 msgid "Error"
@@ -772,7 +775,7 @@ msgstr "Εκτίμηση"
 
 #: src/Gtk/EstimateBox.vala:54
 msgid "Estimating System Size..."
-msgstr "Εκτίμηση Μεγέθους Συστήματος..."
+msgstr "Εκτίμηση μεγέθους συστήματος..."
 
 #: src/Core/Main.vala:1569
 msgid "Estimating system size..."
@@ -784,15 +787,15 @@ msgstr "Παραδείγματα"
 
 #: src/Gtk/UsersBox.vala:132
 msgid "Exclude All Files"
-msgstr "Εξαίρεση Όλων των Αρχείων"
+msgstr "Εξαίρεση όλων των αρχείων"
 
 #: src/Gtk/RestoreExcludeBox.vala:55 src/Gtk/ExcludeAppsBox.vala:51
 msgid "Exclude Application Settings"
-msgstr "Εξαίρεση Ρυθμίσεων Εφαρμογών"
+msgstr "Εξαίρεση ρυθμίσεων εφαρμογών"
 
 #: src/Gtk/RestoreWindow.vala:99
 msgid "Exclude Apps"
-msgstr "Εξαίρεση Εφαρμογών"
+msgstr "Εξαίρεση εφαρμογών"
 
 #: src/Gtk/ExcludeListSummaryWindow.vala:49
 msgid "Exclude List Summary"
@@ -821,19 +824,19 @@ msgstr "Αποτυχία δημιουργίας καταλόγου"
 
 #: src/Core/Main.vala:1689
 msgid "Failed to create new snapshot"
-msgstr "Αποτυχία δημιουργίας νέου στιγμιοτύπου"
+msgstr "Αποτυχία δημιουργίας νέου στιγμιότυπου"
 
 #: src/Core/Main.vala:1451
 msgid "Failed to create snapshot"
-msgstr "Αποτυχία δημιουργίας στιγμιοτύπου"
+msgstr "Αποτυχία δημιουργίας στιγμιότυπου"
 
 #: src/Core/Main.vala:1778
 msgid "Failed to create subvolume snapshot"
-msgstr "Αποτυχία δημιουργίας στιγμιοτύπου υπο-όγκου"
+msgstr "Αποτυχία δημιουργίας στιγμιότυπου υποτόμου"
 
 #: src/Core/SnapshotRepo.vala:912 src/Core/SnapshotRepo.vala:916
 msgid "Failed to create symlinks"
-msgstr "Αποτυχία δημιουργίας συμβ. συνδέσμων"
+msgstr "Αποτυχία δημιουργίας συμβολικών συνδέσμων"
 
 #: src/Utility/TeeJee.FileSystem.vala:391
 msgid "Failed to delete directory"
@@ -845,15 +848,15 @@ msgstr "Αποτυχία διαγραφής αρχείου"
 
 #: src/Core/Subvolume.vala:161
 msgid "Failed to delete snapshot nested subvolume"
-msgstr "Αποτυχία διαγραφής στιγμιοτύπου εμφωλευμένου υπο-όγκου"
+msgstr "Αποτυχία διαγραφής υποτόμου με εμφωλευμένο στιγμιότυπο"
 
 #: src/Core/Subvolume.vala:175
 msgid "Failed to delete snapshot subvolume"
-msgstr "Αποτυχία διαγραφής υπο-όγκου στιγμιοτύπου"
+msgstr "Αποτυχία διαγραφής υποτόμου στιγμιότυπου"
 
 #: src/Core/SnapshotRepo.vala:928
 msgid "Failed to delete symlinks"
-msgstr "Αποτυχία διαγραφής συμβ. συνδέσμων"
+msgstr "Αποτυχία διαγραφής συμβολικών συνδέσμων"
 
 #: src/Utility/CronTab.vala:257
 msgid "Failed to export crontab file"
@@ -862,15 +865,15 @@ msgstr "Αποτυχία εξαγωγής αρχείου προγραμματι�
 #: src/AppConsole.vala:715 src/AppConsole.vala:784 src/AppConsole.vala:928
 #: src/AppConsole.vala:1031 src/AppConsole.vala:1082 src/AppConsole.vala:1128
 msgid "Failed to get input from user in 3 attempts"
-msgstr "Αποτυχία λήψης δεδομένων από το χρήστη κατόπιν 3 προσπαθειών"
+msgstr "Αποτυχία λήψης δεδομένων από τον χρήστη κατόπιν 3 προσπαθειών"
 
 #: src/Utility/Device.vala:746
 msgid "Failed to get partition list"
-msgstr "Αποτυχία λήψης λίστας κατατμήσεων"
+msgstr "Αποτυχία λήψης λίστας διαμερισμάτων"
 
 #: src/Core/Main.vala:3687
 msgid "Failed to get partition list."
-msgstr "Αποτυχία λήψης λίστας κατατμήσεων."
+msgstr "Αποτυχία λήψης λίστας διαμερισμάτων."
 
 #: src/Utility/CronTab.vala:240
 msgid "Failed to install crontab file"
@@ -887,15 +890,15 @@ msgstr "Αποτυχία μετακίνησης αρχείου"
 #: src/Core/Main.vala:3255
 msgid "Failed to move system subvolume to snapshot directory"
 msgstr ""
-"Αποτυχία μετακίνησης του υπο-όγκου του συστήματος στον κατάλογο στιγμιοτύπων"
+"Αποτυχία μετακίνησης του υποτόμου συστήματος στον κατάλογο στιγμιότυπων"
 
 #: src/Core/Main.vala:4152
 msgid "Failed to query subvolume list"
-msgstr "Αποτυχία αναζήτησης της λίστας των υπο-όγκων"
+msgstr "Αποτυχία αναζήτησης της λίστας υποτόμων"
 
 #: src/Core/Main.vala:4237
 msgid "Failed to query subvolume quota"
-msgstr "Απέτυχε το ερώτημα για το όριο υποτόμου"
+msgstr "Αποτυχία αναζήτησης ορίου υποτόμου"
 
 #: src/Utility/CronTab.vala:50
 msgid "Failed to read cron tab"
@@ -909,7 +912,7 @@ msgstr "Αποτυχία ανάγνωσης αρχείου"
 
 #: src/Core/SnapshotRepo.vala:892
 msgid "Failed to remove"
-msgstr "Αποτυχία διαγραφής"
+msgstr "Αποτυχία αφαίρεσης"
 
 #: src/Utility/CronTab.vala:213
 msgid "Failed to remove cron job"
@@ -918,11 +921,11 @@ msgstr "Αποτυχία αφαίρεσης προγραμματισμένης �
 #: src/Core/Snapshot.vala:516 src/Core/Snapshot.vala:528
 #: src/Core/Snapshot.vala:536
 msgid "Failed to remove snapshot"
-msgstr "Αποτυχία διαγραφής στιγμιοτύπου"
+msgstr "Αποτυχία αφαίρεσης στιγμιότυπου"
 
 #: src/Core/Subvolume.vala:267
 msgid "Failed to restore system subvolume"
-msgstr "Αποτυχία επαναφοράς του υπο-όγκου του συστήματος"
+msgstr "Αποτυχία επαναφοράς υποτόμου συστήματος"
 
 #: src/Core/Main.vala:1643
 msgid "Failed to save exclude list"
@@ -940,7 +943,7 @@ msgstr "Αποτυχία αποπροσάρτησης"
 
 #: src/Core/Main.vala:3892
 msgid "Failed to unmount device!"
-msgstr "Αποτυχία αποπροσάρτησης συσκευής"
+msgstr "Αποτυχία αποπροσάρτησης συσκευής!"
 
 #: src/Utility/TeeJee.FileSystem.vala:186
 msgid "Failed to write file"
@@ -948,38 +951,39 @@ msgstr "Αποτυχία εγγραφής αρχείου"
 
 #: src/Gtk/RsyncLogBox.vala:122
 msgid "File (snapshot)"
-msgstr "Αρχείο (στιγμιοτύπου)"
+msgstr "Αρχείο (στιγμιότυπο)"
 
 #: src/Gtk/RsyncLogBox.vala:119
 msgid "File (system)"
-msgstr "Αρχείο (συστήματος)"
+msgstr "Αρχείο (σύστημα)"
 
 #: src/Gtk/BackupBox.vala:83
 msgid "File and directory counts:"
-msgstr "Καταμέτρηση αρχείων και καταλόγων:"
+msgstr "Πλήθος αρχείων και καταλόγων:"
 
 #: src/Utility/TeeJee.FileSystem.vala:216 src/Utility/RsyncTask.vala:305
 #: src/Utility/CronTab.vala:225
 msgid "File not found"
-msgstr "Το αρχείο δε βρέθηκε"
+msgstr "Το αρχείο δεν βρέθηκε"
 
 #: src/Gtk/ExcludeListSummaryWindow.vala:62
 msgid ""
 "Files &amp; directories matching the patterns below will be excluded. "
 "Patterns starting with a + will include the item instead of excluding."
 msgstr ""
-"Τα αρχεία και οι κατάλογοι που ταιριάζουν με τα παρακάτω μοτίβα θα "
-"αποκλειστούν. Μοτίβα που ξεκινούν με το + θα συμπεριλάβουν το αντικείμενο "
-"αντί να το αποκλείσουν."
+"Θα εξαιρεθούν τα αρχεία και οι κατάλογοι που ταιριάζουν με τα παρακάτω "
+"μοτίβα. Τα μοτίβα που ξεκινούν με «+» θα συμπεριλαμβάνουν το στοιχείο αντί "
+"να το εξαιρούν."
 
 #: src/Gtk/SnapshotBackendBox.vala:201
 msgid "Files and directories can be excluded to save disk space."
 msgstr ""
-"Αρχεία και κατάλογοι δύνανται να εξαιρεθούν για εξοικονόμηση χώρου στο δίσκο."
+"Μπορείτε να εξαιρέσετε αρχεία και καταλόγους για εξοικονόμηση χώρου στον "
+"δίσκο."
 
 #: src/Gtk/RestoreBox.vala:119
 msgid "Files and directory counts:"
-msgstr "Καταμέτρηση αρχείων και καταλόγων:"
+msgstr "Πλήθος αρχείων και καταλόγων:"
 
 #: src/Utility/Device.vala:1986
 #, c-format
@@ -988,7 +992,7 @@ msgstr "Σύστημα αρχείων"
 
 #: src/Gtk/RsyncLogBox.vala:302
 msgid "Filter by name or path"
-msgstr "Φιλτράρισμα μέσω ονόματος ή μονοπατιού"
+msgstr "Φιλτράρισμα κατά όνομα ή διαδρομή"
 
 #: src/Gtk/SettingsWindow.vala:103
 msgid "Filters"
@@ -997,7 +1001,7 @@ msgstr "Φίλτρα"
 #: src/Gtk/BackupWindow.vala:98 src/Gtk/SetupWizardWindow.vala:203
 #: src/Gtk/DeleteWindow.vala:103
 msgid "Finish"
-msgstr "Λήξη"
+msgstr "Ολοκλήρωση"
 
 #: src/Gtk/RestoreWindow.vala:130 src/Gtk/SetupWizardWindow.vala:116
 msgid "Finished"
@@ -1013,7 +1017,7 @@ msgstr "Το πρώτο στιγμιότυπο χρειάζεται:"
 
 #: src/Core/Main.vala:3188
 msgid "Found existing pre-restore snapshot"
-msgstr "Βρέθηκε υπάρχον στιγμιότυπο πριν την επαναφορά"
+msgstr "Βρέθηκε υπάρχον στιγμιότυπο προεπαναφοράς"
 
 #: src/Gtk/BackupDeviceBox.vala:216
 msgid "Free"
@@ -1033,11 +1037,11 @@ msgstr "Δεν επιλέχθηκε συσκευή GRUB"
 
 #: src/AppConsole.vala:1101
 msgid "GRUB will NOT be reinstalled"
-msgstr "Το GRUB ΔΕ θα επανεγκατασταθεί"
+msgstr "ΔΕΝ θα γίνει εκ νέου εγκατάσταση του GRUB"
 
 #: src/Core/Main.vala:2617
 msgid "Generating initramfs..."
-msgstr "Δημιουργία initramfs..."
+msgstr "Δημιουργία του initramfs..."
 
 #: src/AppConsole.vala:388
 msgid "Global"
@@ -1063,11 +1067,11 @@ msgstr "Απόκρυψη εξόδου rsync"
 
 #: src/Gtk/DeleteWindow.vala:182
 msgid "Hide this window (files will be deleted in background)"
-msgstr "Απόκρυψη αυτού του παραθύρου (λειτουργία στο παρασκήνιο)"
+msgstr "Απόκρυψη αυτού του παραθύρου (τα αρχεία διαγράφονται στο παρασκήνιο)"
 
 #: src/Gtk/UsersBox.vala:116
 msgid "Home"
-msgstr "Αρχικός κατάλογος"
+msgstr "Προσωπικός φάκελος"
 
 #: src/Gtk/SnapshotListBox.vala:300 src/Core/Tags.vala:39
 msgid "Hourly"
@@ -1086,25 +1090,24 @@ msgid ""
 "If the restored system fails to boot, then boot from the Live CD/USB, "
 "install Timeshift, and try restoring another snapshot."
 msgstr ""
-"Αν το αποκαταστημένο σύστημα δεν μπορεί να εκκινήσει, τότε εκκινήστε από το "
-"Live CD/USB, εγκαταστήστε το Timeshift και δοκιμάστε να επαναφέρετε ένα άλλο "
-"στιγμιότυπο."
+"Εάν η εκκίνηση του ανακτηθέντος συστήματος αποτύχει, τότε κάντε εκκίνηση από "
+"το Live CD/USB, εγκαταστήστε το Timeshift και δοκιμάστε να επαναφέρετε ένα "
+"άλλο στιγμιότυπο."
 
 #: src/Core/Main.vala:2481
 msgid ""
 "If these terms are not acceptable to you, please do not proceed beyond this "
 "point!"
 msgstr ""
-"Εάν αυτοί οι όροι δεν είναι αποδεκτοί από εσάς, παρακαλούμε μην προχωρήσετε "
-"πέρα από αυτό το σημείο!"
+"Εάν αυτοί οι όροι δεν είναι αποδεκτοί για εσάς, μην προχωρήσετε παρακάτω!"
 
 #: src/Gtk/ExcludeBox.vala:54
 msgid "Include / Exclude Patterns"
-msgstr "Συμπερίληψη/εξαίρεση μοτίβων"
+msgstr "Μοτίβα συμπερίληψης/εξαίρεσης"
 
 #: src/Gtk/UsersBox.vala:336
 msgid "Include @home subvolume in backups"
-msgstr "Συμπερίληψη του υπο-όγκου @home στα εφεδρικά αντίγραφα"
+msgstr "Συμπερίληψη του υποτόμου @home στα αντίγραφα ασφαλείας"
 
 #: src/Gtk/UsersBox.vala:262
 msgid "Include All Files"
@@ -1112,24 +1115,24 @@ msgstr "Συμπερίληψη όλων των αρχείων"
 
 #: src/Gtk/UsersBox.vala:190
 msgid "Include Only Hidden Files"
-msgstr "Συμπερίληψη μόνο των κρυφών αρχείων"
+msgstr "Συμπερίληψη μόνο των κρυμμένων αρχείων"
 
 #: src/Core/Main.vala:2295
 msgid "Invalid Snapshot"
-msgstr "Μη-έγκυρο Στιγμιότυπο"
+msgstr "Μη έγκυρο στιγμιότυπο"
 
 #: src/AppConsole.vala:259
 #, c-format
 msgid "Invalid command line arguments"
-msgstr "Μη-έγκυρα ορίσματα στη γραμμή εντολών"
+msgstr "Μη έγκυρα ορίσματα στη γραμμή εντολών"
 
 #: src/Gtk/MainWindow.vala:818
 msgid "Invalid snapshot"
-msgstr "Μη-έγκυρο στιγμιότυπο"
+msgstr "Μη έγκυρο στιγμιότυπο"
 
 #: src/Gtk/ExcludeBox.vala:282
 msgid "Items Not Selected"
-msgstr "Μη-επιλεγμένα Αντικείμενα"
+msgstr "Δεν έχουν επιλεχθεί στοιχεία"
 
 #: src/Gtk/ScheduleBox.vala:255
 msgid "Keep"
@@ -1141,27 +1144,26 @@ msgid ""
 "etc. If un-checked, previous configuration files will be restored from "
 "snapshot."
 msgstr ""
-"Διατήρηση αρχείων ρυθμίσεων για προγράμματα bittorrent, όπως το Deluge, το "
-"Transmission κ.τ.λ. Εάν η ρύθμιση αυτή απενεργοποιηθεί, το στιγμιότυπο θα "
-"επαναφέρει παλαιότερα  αρχεία ρυθμίσεων"
+"Διατήρηση αρχείων ρυθμίσεων για προγράμματα Bittorrent, όπως τα Deluge, "
+"Transmission κ.λπ. Εάν απενεργοποιήσετε αυτήν την επιλογή, θα ανακτηθούν "
+"προηγούμενα αρχεία ρυθμίσεων από το στιγμιότυπο."
 
 #: src/Gtk/RestoreExcludeBox.vala:85
 msgid ""
 "Keep configuration files for web browsers like Firefox and Chrome. If un-"
 "checked, previous configuration files will be restored from snapshot"
 msgstr ""
-"Διατήρηση αρχείων ρυθμίσεων για περιηγητές, όπως το Firefox και το Chrome. "
-"Εάν η ρύθμιση αυτή απενεργοποιηθεί, το στιγμιότυπο θα επαναφέρει παλαιότερα  "
-"αρχεία ρυθμίσεων"
+"Διατήρηση αρχείων ρυθμίσεων για προγράμματα περιήγησης, όπως το Firefox και "
+"το Chrome. Εάν απενεργοποιήσετε αυτήν την επιλογή, θα ανακτηθούν προηγούμενα "
+"αρχεία ρυθμίσεων από το στιγμιότυπο."
 
 #: src/Gtk/RestoreDeviceBox.vala:244
 msgid "Keep on Root Device"
-msgstr "Διατήρηση στη Συσκευή Root"
+msgstr "Διατήρηση στη συσκευή ρίζας"
 
 #: src/Gtk/RestoreDeviceBox.vala:229
 msgid "Keep this mount path on the root filesystem"
-msgstr ""
-"Διατήρηση αυτής της διαδρομής προσάρτησης στο σύστημα αρχείων του root"
+msgstr "Διατήρηση αυτής της διαδρομής προσάρτησης στο σύστημα αρχείων ρίζας"
 
 #: src/Gtk/SnapshotListBox.vala:525
 msgid "LIVE"
@@ -1266,7 +1268,7 @@ msgstr "Απαρίθμηση στιγμιοτύπων"
 
 #: src/Gtk/MainWindow.vala:950
 msgid "Live USB Mode (Restore Only)"
-msgstr "Λειτουργία Live USB (Μόνο για Επαναφορά)"
+msgstr "Λειτουργία Live USB (Μόνο για επαναφορά)"
 
 #: src/Gtk/BackupWindow.vala:88 src/Gtk/SettingsWindow.vala:90
 #: src/Gtk/SetupWizardWindow.vala:100
@@ -1279,7 +1281,7 @@ msgstr "Το κύριο παράθυρο κλείστηκε από το χρήσ
 
 #: src/Gtk/SnapshotListBox.vala:351
 msgid "Mark/Unmark for Deletion"
-msgstr "Επισήμανση/Αποσήμανση για Διαγραφή"
+msgstr "Επισήμανση/κατάργηση επισήμανσης για διαγραφή"
 
 #: src/Core/SnapshotRepo.vala:627 src/Core/SnapshotRepo.vala:673
 msgid "Maximum backups exceeded for backup level"
@@ -1433,9 +1435,9 @@ msgid ""
 "OS must be installed on a BTRFS partition with Ubuntu-type subvolume layout "
 "(@ and @home subvolumes). Other layouts are not supported."
 msgstr ""
-"Το λειτουργικό σύστημα πρέπει να είναι εγκατεστημένο  σε μια κατάτμηση BTRFS "
-"με διάταξη υπο-όγκων τύπου Ubuntu (@ και @home). Άλλες διατάξεις δεν "
-"υποστηρίζονται."
+"Το λειτουργικό σύστημα πρέπει να είναι εγκατεστημένο σε διαμέρισμα BTRFS και "
+"η διάταξη των υποτόμων να είναι τύπου Ubuntu (υποτόμοι @ και @home). Δεν "
+"υποστηρίζονται άλλες διατάξεις."
 
 #: src/Core/Main.vala:4410
 msgid "Older log files removed"
@@ -1494,12 +1496,12 @@ msgstr "Ανάλυση αρχείου καταγραφής..."
 
 #: src/Gtk/RestoreDeviceBox.vala:510
 msgid "Partition has an unsupported subvolume layout."
-msgstr "Η κατάτμηση έχει μη-υποστηριζόμενη διάταξη υπο-όγκου"
+msgstr "Το διαμέρισμα δεν διαθέτει υποστηριζόμενη διάταξη υποτόμων."
 
 #: src/Gtk/RestoreDeviceBox.vala:93 src/Core/SnapshotRepo.vala:604
 #, c-format
 msgid "Path"
-msgstr "Μονοπάτι"
+msgstr "Διαδρομή"
 
 #: src/Gtk/ExcludeBox.vala:166
 msgid "Pattern"
@@ -1549,7 +1551,7 @@ msgstr "Ελέγξτε εάν έχετε πολλά παράθυρα ανοιχ�
 
 #: src/Core/Main.vala:2513
 msgid "Please do not interrupt the restore process!"
-msgstr "Μη διακόψετε τη διαδικασία επαναφοράς!"
+msgstr "Μην διακόψετε τη διαδικασία επαναφοράς!"
 
 #: src/Core/Main.vala:366
 msgid "Please install required packages and try running TimeShift again"
@@ -1635,9 +1637,9 @@ msgid ""
 "Re-generates initramfs for all installed kernels. This is generally not "
 "needed. Select this only if the restored system fails to boot."
 msgstr ""
-"Δημιουργεί εκ νέου το  initramfs για όλους τους εγκατεστημένους πυρήνες. "
-"Αυτό συνήθως δε χρειάζεται. Επιλέξτε το μόνο εάν το αποκαταστημένο σύστημα "
-"δεν μπορεί να εκκινήσει."
+"Δημιουργεί εκ νέου το initramfs για όλους τους εγκατεστημένους πυρήνες. Αυτό "
+"συνήθως δεν χρειάζεται. Επιλέξτε το μόνο αν η εκκίνηση του ανακτηθέντος "
+"συστήματος αποτύχει."
 
 #: src/AppConsole.vala:1025
 #, c-format
@@ -1715,11 +1717,11 @@ msgstr "Γίνεται αφαίρεση των στιγμιοτύπων"
 #: src/Gtk/MainWindow.vala:146 src/Gtk/RsyncLogBox.vala:377
 #: src/Gtk/RsyncLogBox.vala:566 src/AppConsole.vala:376
 msgid "Restore"
-msgstr "Αποκατάσταση"
+msgstr "Επαναφορά"
 
 #: src/Gtk/UsersBox.vala:325
 msgid "Restore @home subvolume"
-msgstr "Αποκατάσταση υπο-όγκου @home"
+msgstr "Επαναφορά υποτόμου @home"
 
 #: src/Gtk/RestoreWindow.vala:89
 msgid "Restore Device"
@@ -1731,29 +1733,29 @@ msgstr "Αποκατάσταση Εξαίρεσης"
 
 #: src/Gtk/RestoreWindow.vala:69
 msgid "Restore Snapshot"
-msgstr "Αποκατάσταση Στιγμιοτύπου"
+msgstr "Επαναφορά στιγμιότυπου"
 
 #: src/Core/Main.vala:3094 src/Core/Main.vala:3136
 msgid "Restore completed"
-msgstr "Η αποκατάσταση ολοκληρώθηκε"
+msgstr "Η επαναφορά ολοκληρώθηκε"
 
 #: src/Gtk/MainWindow.vala:147
 msgid "Restore selected snapshot"
-msgstr "Αποκατάσταση του επιλεγμένου στιγμιοτύπου"
+msgstr "Επαναφορά επιλεγμένου στιγμιότυπου"
 
 #: src/AppConsole.vala:377
 msgid "Restore snapshot"
-msgstr "Αποκατάσταση στιγμιοτύπου"
+msgstr "Επαναφορά στιγμιότυπου"
 
 #: src/Gtk/RestoreFinishBox.vala:96
 msgid "Restored subvolumes will become active after system is restarted."
 msgstr ""
-"Οι αποκατεστημένοι υπο-όγκοι θα ενεργοποιηθούν κατόπιν επανεκκίνησης του "
+"Οι ανακτηθέντες υποτόμοι θα ενεργοποιηθούν κατόπιν επανεκκίνησης του "
 "συστήματος."
 
 #: src/Core/Subvolume.vala:271
 msgid "Restored system subvolume"
-msgstr "Ο υπο-όγκος του συστήματος έχει αποκατασταθεί"
+msgstr "Ο υποτόμος συστήματος έχει ανακτηθεί"
 
 #: src/Gtk/RestoreBox.vala:77 src/Gtk/RestoreBox.vala:190
 msgid "Restoring Snapshot..."
@@ -1765,10 +1767,9 @@ msgid ""
 "currently in use will be preserved as a new snapshot. If required, this "
 "snapshot can be restored later to 'undo' the restore."
 msgstr ""
-"Η αποκατάσταση ενός στιγμιότυπου θα αντικαταστήσει τους υπο-όγκους του "
-"συστήματος, και οι παρόντες υπο-όγκοι θα διατηρηθούν ως νέο στιγμιότυπο. Εάν "
-"υπάρξει ανάγκη, αυτό το στιγμιότυπο μπορεί να αποκατασταθεί αργότερα για να "
-"«αναιρέσει» την επαναφορά."
+"Η ανάκτηση ενός στιγμιότυπου αντικαθιστά τους υποτόμους του συστήματος, ενώ "
+"οι τρέχοντες υποτόμοι διατηρούνται ως νέο στιγμιότυπο. Εάν χρειαστεί, αυτό "
+"το στιγμιότυπο μπορεί να ανακτηθεί αργότερα για να «αναιρέσει» την επαναφορά."
 
 #: src/Core/Main.vala:3063
 msgid "Restoring snapshot..."
@@ -1782,12 +1783,12 @@ msgid ""
 "files will be backed up when snapshot is created, and replaced when snapshot "
 "is restored."
 msgstr ""
-"Η αποκατάσταση στιγμιότυπων αντικαθιστά μόνο τα αρχεία και τις ρυθμίσεις του "
-"συστήματος. Τα μη-κρυμμένα αρχεία και τα αρχεία χρηστών στο «home»  δε θα "
-"επηρεαστούν. Αυτή η συμπεριφορά μπορεί να τροποποιηθεί προσθέτοντας ένα "
-"φίλτρο για τη συμπερίληψη των αρχείων αυτών. Τα αρχεία αυτά θα αντιγράφονται "
-"σε στιγμιότυπα κατά τη δημιουργία, και θα αντικαθιστώνται κατά την "
-"αποκατάσταση."
+"Η ανάκτηση των στιγμιότυπων αντικαθιστά αποκλειστικά τα αρχεία τις ρυθμίσεις "
+"του συστήματος. Δεν επηρεάζει τα μη κρυμμένα αρχεία και φάκελους στους "
+"προσωπικούς καταλόγους των χρηστών. Μπορείτε να αλλάξετε αυτήν τη "
+"συμπεριφορά προσθέτοντας ένα φίλτρο που περιλαμβάνει αυτά τα αρχεία. Τα "
+"συμπεριλαμβανόμενα αρχεία αντιγράφονται κατά τη δημιουργία ενός στιγμιότυπου "
+"και αντικαθίστανται κατά την επαναφορά του."
 
 #: src/Gtk/BackupWindow.vala:204 src/Gtk/MainWindow.vala:365
 msgid "Resume"
@@ -1835,11 +1836,11 @@ msgid ""
 "even install another Linux distribution and later roll-back the previous "
 "distribution by restoring a snapshot."
 msgstr ""
-"Η αποθήκευση στιγμιότυπων σε δίσκο εκτός συστήματος σας επιτρέπει να "
-"διαμορφώσετε και να επανεγκαταστήσετε το λειτουργικό σύστημα στο δίσκο "
-"συστήματος χωρίς να χάσετε τα στιγμιότυπα που είναι αποθηκευμένα σε αυτόν. "
+"Η αποθήκευση στιγμιότυπων σε δίσκο εκτός του συστήματος σάς επιτρέπει να "
+"διαμορφώσετε και να επανεγκαταστήσετε το λειτουργικό σύστημα στον δίσκο "
+"συστήματος, χωρίς να χάσετε τα στιγμιότυπα που είναι αποθηκευμένα σε αυτόν. "
 "Μπορείτε ακόμη να εγκαταστήσετε μια άλλη διανομή Linux και αργότερα να "
-"επαναφέρετε την προηγούμενη διανομή επαναφέροντας ένα στιγμιότυπο."
+"επιστρέψετε στην προηγούμενη επαναφέροντας ένα στιγμιότυπο."
 
 #: src/Core/Main.vala:1575 src/Core/Main.vala:1722 src/Core/Main.vala:1724
 msgid "Saving to device"
@@ -1873,17 +1874,17 @@ msgid ""
 "Scheduled snapshots are enabled. Snapshots will be created automatically for "
 "selected levels."
 msgstr ""
-"Τα περιοδικά στιγμιότυπα είναι ενεργοποιημένα. Θα δημιουργούνται περιοδικά "
-"στιγμιότυπα για τα επιλεγμένα επίπεδα."
+"Έχετε ενεργοποιήσει τα προγραμματισμένα στιγμιότυπα. Τα στιγμιότυπα θα "
+"δημιουργούνται αυτόματα για τα επιλεγμένα επίπεδα."
 
 #: src/AppConsole.vala:905
 #, c-format
 msgid "Select '%s' device (default = %s)"
-msgstr "Επιλογή συσκευής '%s' (προεπιλογή = %s)"
+msgstr "Επιλογή συσκευής «%s» (προεπιλογή = %s)"
 
 #: src/AppConsole.vala:707 src/Core/SnapshotRepo.vala:510
 msgid "Select BTRFS system disk with root subvolume (@)"
-msgstr "Επιλογή δίσκου συστήματος BTRFS με υπο-όγκο root(@)"
+msgstr "Επιλογή δίσκου συστήματος BTRFS με υποτόμο ρίζας (@)"
 
 #: src/AppConsole.vala:1042
 msgid "Select GRUB device"
@@ -1916,19 +1917,19 @@ msgstr "Επιλογή συσκευής προορισμού"
 #: src/Gtk/BackupDeviceBox.vala:411
 #, c-format
 msgid "Select a partition on this disk"
-msgstr "Επιλέξτε κατάτμηση σε αυτόν τον δίσκο"
+msgstr "Επιλέξτε ένα διαμέρισμα σε αυτόν τον δίσκο"
 
 #: src/Gtk/MainWindow.vala:795
 msgid "Select a single snapshot to restore"
-msgstr "Επιλογή ενός μεμονωμένου στιγμιότυπου για επαναφορά"
+msgstr "Επιλέξτε ένα μόνο στιγμιότυπο προς επαναφορά"
 
 #: src/Gtk/RestoreDeviceBox.vala:467
 msgid "Select another device for root file system (/)"
-msgstr "Επιλογή άλλης συσκευής για το root σύστημα αρχείων (/)"
+msgstr "Επιλογή άλλης συσκευής για το σύστημα αρχείων ρίζας (/)"
 
 #: src/Core/SnapshotRepo.vala:546 src/Core/SnapshotRepo.vala:575
 msgid "Select another device or free up some space"
-msgstr "Επιλογή άλλης συσκευής ή απελευθέρωση χώρου"
+msgstr "Επιλέξτε άλλη συσκευή ή ελευθερώστε χώρο"
 
 #: src/Gtk/MainWindow.vala:528 src/Gtk/MainWindow.vala:535
 msgid "Select another device to delete snapshots"
@@ -1940,7 +1941,7 @@ msgstr "Επιλογή άλλης συσκευής;"
 
 #: src/Gtk/RestoreExcludeBox.vala:57
 msgid "Select applications to exclude from restore"
-msgstr "Επιλογή εφαρμογών που θα εξαιρεθούν από την επαναφορά"
+msgstr "Επιλέξτε εφαρμογές που θα εξαιρεθούν από την επαναφορά"
 
 #: src/AppConsole.vala:690
 msgid "Select backup device"
@@ -1964,11 +1965,11 @@ msgstr "Επιλέξτε στιγμιότυπα προς διαγραφή"
 
 #: src/Gtk/RestoreDeviceBox.vala:439
 msgid "Select the device for root file system (/)"
-msgstr "Επιλογή της συσκευής για το root σύστημα αρχείων (/)"
+msgstr "Επιλέξτε τη συσκευή για το σύστημα αρχείων ρίζας (/)"
 
 #: src/Gtk/RestoreDeviceBox.vala:83
 msgid "Select the devices where files will be restored."
-msgstr "Επιλογή των συσκευών στις οποίες θα γίνει αποκατάσταση των αρχείων."
+msgstr "Επιλέξτε τις συσκευές στις οποίες θα γίνει επαναφορά των αρχείων."
 
 #: src/Gtk/ScheduleBox.vala:284
 msgid "Select the intervals for creating snapshots"
@@ -1976,27 +1977,27 @@ msgstr "Επιλέξτε τα χρονικά διαστήματα για τη δ
 
 #: src/Gtk/ExcludeBox.vala:283
 msgid "Select the items to be removed from the list"
-msgstr "Επιλογή των στοιχείων προς αφαίρεση από τη λίστα"
+msgstr "Επιλέξτε τα στοιχεία που θα αφαιρεθούν από τη λίστα"
 
 #: src/Core/SnapshotRepo.vala:472
 msgid "Select the snapshot device"
-msgstr "Επιλογή της συσκευής στιγμιότυπων"
+msgstr "Επιλέξτε τη συσκευή στιγμιότυπων"
 
 #: src/Gtk/MainWindow.vala:788
 msgid "Select the snapshot to restore"
-msgstr "Επιλογή στιγμιότυπου για επαναφορά"
+msgstr "Επιλέξτε το στιγμιότυπο προς επαναφορά"
 
 #: src/Gtk/DeleteWindow.vala:87
 msgid "Select the snapshots to be deleted"
-msgstr "Επιλογή στιγμιότυπων προς διαγραφή"
+msgstr "Επιλέξτε τα στιγμιότυπα προς διαγραφή"
 
 #: src/Gtk/MainWindow.vala:614
 msgid "Select the snapshots to mark for deletion"
-msgstr "Επιλογή στιγμιότυπων προς διαγραφή"
+msgstr "Επιλέξτε τα στιγμιότυπα προς επισήμανση για διαγραφή"
 
 #: src/Gtk/RestoreDeviceBox.vala:79
 msgid "Select the target devices where system will be cloned."
-msgstr "Επιλογή των συσκευών προορισμού όπου θα κλωνοποιηθεί το σύστημα."
+msgstr "Επιλέξτε τις συσκευές προορισμού όπου θα κλωνοποιηθεί το σύστημα."
 
 #: src/Core/Main.vala:3618
 msgid "Selected default snapshot device"
@@ -2008,11 +2009,11 @@ msgstr "Επιλέχθηκε ο προεπιλεγμένος τύπος στιγ
 
 #: src/Gtk/BackupDeviceBox.vala:389
 msgid "Selected device does not have BTRFS partition"
-msgstr "Η επιλεγμένη συσκευή δε διαθέτει κατάτμηση BTRFS"
+msgstr "Η επιλεγμένη συσκευή δεν διαθέτει διαμέρισμα BTRFS"
 
 #: src/Gtk/BackupDeviceBox.vala:386
 msgid "Selected device does not have Linux partition"
-msgstr "Η επιλεγμένη συσκευή δε διαθέτει κατάτμηση Linux"
+msgstr "Η επιλεγμένη συσκευή δεν διαθέτει διαμέρισμα Linux"
 
 #: src/Core/SnapshotRepo.vala:144
 msgid "Selected snapshot device"
@@ -2029,16 +2030,16 @@ msgstr "Το επιλεγμένο στιγμιότυπο έχει επισημα
 #: src/Gtk/MainWindow.vala:819
 msgid "Selected snapshot is marked for deletion and cannot be restored"
 msgstr ""
-"Το επιλεγμένο στιγμιότυπο έχει επισημανθεί προς διαγραφή και δεν μπορεί να "
-"επαναφερθεί"
+"Το επιλεγμένο στιγμιότυπο έχει επισημανθεί προς διαγραφή και δεν είναι "
+"δυνατή η επαναφορά του"
 
 #: src/Gtk/UsersBox.vala:234
 msgid ""
 "Selected user has an encrypted home directory. It's not possible to include "
 "only hidden files."
 msgstr ""
-"Ο επιλεγμένος χρήστης έχει κρυπτογραφήσει τον κατάλογό του. Δεν είναι δυνατή "
-"η συμπερίληψη μόνο των κρυφών αρχείων."
+"Ο επιλεγμένος χρήστης διαθέτει κρυπτογραφημένο προσωπικό φάκελο. Δεν είναι "
+"δυνατή η συμπερίληψη μόνο των κρυμμένων αρχείων."
 
 #: src/Utility/Device.vala:1971
 #, c-format
@@ -2059,11 +2060,11 @@ msgstr "Ρυθμίσεις"
 
 #: src/Gtk/FinishBox.vala:58
 msgid "Setup Complete"
-msgstr "Η ρύθμιση έχει ολοκληρωθεί"
+msgstr "Η ρύθμιση ολοκληρώθηκε"
 
 #: src/Gtk/SetupWizardWindow.vala:64 src/Gtk/MainWindow.vala:348
 msgid "Setup Wizard"
-msgstr "Οδηγός ρυθμίσεων"
+msgstr "Οδηγός ρύθμισης"
 
 #: src/AppConsole.vala:393
 msgid "Show additional debug messages"
@@ -2117,8 +2118,8 @@ msgid ""
 "Snapshot '%s' is being used by the system and cannot be deleted. Restart the "
 "system to activate the restored snapshot."
 msgstr ""
-"Το στιγμιότυπο '%s' χρησιμοποιείται από το σύστημα και δε δύναται να "
-"διαγραφεί. Επανεκκινήστε το σύστημα για να ενεργοποιήσετε το επαναφερόμενο "
+"Το στιγμιότυπο «%s» χρησιμοποιείται από το σύστημα και δεν είναι δυνατή η "
+"διαγραφή του. Επανεκκινήστε το σύστημα για να ενεργοποιήσετε το ανακτηθέν "
 "στιγμιότυπο."
 
 #: src/Gtk/BackupFinishBox.vala:60
@@ -2178,7 +2179,7 @@ msgid ""
 "Snapshots are created and restored instantly. Snapshot creation is an atomic "
 "transaction at the file system level."
 msgstr ""
-"Τα στιγμιότυπα δημιουργούνται και αποκαθίστανται αμέσως. Η δημιουργία "
+"Τα στιγμιότυπα δημιουργούνται και ανακτώνται αμέσως. Η δημιουργία "
 "στιγμιότυπων είναι μια ατομική συναλλαγή σε επίπεδο συστήματος αρχείων."
 
 #: src/Gtk/SnapshotBackendBox.vala:195
@@ -2200,7 +2201,7 @@ msgstr ""
 #: src/Gtk/ScheduleBox.vala:127
 #, c-format
 msgid "Snapshots are not scheduled at fixed times."
-msgstr "Τα στιγμιότυπα δεν είναι προγραμματισμένα σε σταθερό χρόνο"
+msgstr "Η λήψη στιγμιότυπων δεν γίνεται σε προκαθορισμένες ώρες."
 
 #: src/Gtk/SnapshotBackendBox.vala:182
 msgid ""
@@ -2216,10 +2217,10 @@ msgid ""
 "copied, deleted or overwritten, there is no risk of data loss. The existing "
 "system is preserved as a new snapshot after restore."
 msgstr ""
-"Τα στιγμιότυπα αποκαθίστανται με αντικατάσταση των υποόγκων του συστήματος. "
-"Δεδομένου ότι τα αρχεία δεν αντιγράφονται, διαγράφονται ή αντικαθίστανται "
-"ποτέ, δεν υπάρχει κίνδυνος απώλειας δεδομένων. Το υπάρχον σύστημα "
-"διατηρείται ως νέο στιγμιότυπο μετά την επαναφορά."
+"Τα στιγμιότυπα ανακτώνται με αντικατάσταση των υποτόμων συστήματος. "
+"Δεδομένου ότι τα αρχεία δεν αντιγράφονται, δεν διαγράφονται ούτε "
+"αντικαθίστανται ποτέ, δεν υπάρχει κίνδυνος απώλειας δεδομένων. Το υπάρχον "
+"σύστημα διατηρείται ως νέο στιγμιότυπο μετά την επαναφορά."
 
 #: src/Gtk/SnapshotBackendBox.vala:184
 msgid ""
@@ -2227,9 +2228,9 @@ msgid ""
 "disk). Storage on other disks is not supported. If system disk fails then "
 "snapshots stored on it will be lost along with the system."
 msgstr ""
-"Τα στιγμιότυπα αποθηκεύονται στον ίδιο δίσκο από τον οποίο δημιουργήθηκαν "
-"(δίσκος συστήματος). Η αποθήκευση σε άλλους δίσκους δεν υποστηρίζεται. Εάν ο "
-"δίσκος συστήματος αποτύχει, τότε τα στιγμιότυπα που είναι αποθηκευμένα σε "
+"Τα στιγμιότυπα αποθηκεύονται στον ίδιο δίσκο από τον οποίο δημιουργούνται "
+"(δίσκος συστήματος). Δεν υποστηρίζεται η αποθήκευση σε άλλους δίσκους. Εάν ο "
+"δίσκος συστήματος αστοχήσει, τότε τα στιγμιότυπα που είναι αποθηκευμένα σε "
 "αυτόν θα χαθούν μαζί με το σύστημα."
 
 #: src/Gtk/BackupDeviceBox.vala:108
@@ -2237,20 +2238,20 @@ msgid ""
 "Snapshots are saved to /timeshift on selected partition. Other locations are "
 "not supported."
 msgstr ""
-"Τα στιγμιότυπα αποθηκεύονται στο /timeshift στην επιλεγμένη κατάτμηση. Άλλες "
-"τοποθεσίες δεν υποστηρίζονται."
+"Τα στιγμιότυπα αποθηκεύονται στον κατάλογο /timeshift του επιλεγμένου "
+"διαμερίσματος. Δεν υποστηρίζονται άλλες τοποθεσίες."
 
 #: src/Gtk/BackupDeviceBox.vala:100
 msgid ""
 "Snapshots are saved to /timeshift-btrfs on selected partition. Other "
 "locations are not supported."
 msgstr ""
-"Τα στιγμιότυπα αποθηκεύονται στο /timeshift-btrfs στην επιλεγμένη κατάτμηση. "
-"Άλλες τοποθεσίες δεν υποστηρίζονται."
+"Τα στιγμιότυπα αποθηκεύονται στον κατάλογο /timeshift-btrfs του επιλεγμένου "
+"διαμερίσματος. Δεν υποστηρίζονται άλλες τοποθεσίες."
 
 #: src/Gtk/MainWindow.vala:962
 msgid "Snapshots available for restore"
-msgstr "Διαθέσιμα στιγμιότυπα για επαναφορά"
+msgstr "Διαθέσιμα στιγμιότυπα προς επαναφορά"
 
 #: src/Gtk/SnapshotBackendBox.vala:199
 msgid ""
@@ -2258,10 +2259,10 @@ msgid ""
 "Saving snapshots to non-system or external disk allows the system to be "
 "restored even if system disk is damaged or re-formatted."
 msgstr ""
-"Τα στιγμιότυπα δύνανται να αποθηκευτούν σε οποιονδήποτε δίσκο με σύστημα "
-"αρχείων Linux. Η αποθήκευση στιγμιότυπων σε μη-συστημικό ή εξωτερικό δίσκο "
-"επιτρέπει την αποκατάσταση του συστήματος ακόμη και αν ο δίσκος του "
-"συστήματος καταστραφεί ή επαναδιαμορφωθεί."
+"Μπορείτε να αποθηκεύετε τα στιγμιότυπα σε οποιονδήποτε δίσκο με σύστημα "
+"αρχείων Linux. Η αποθήκευση στιγμιότυπων σε δίσκους που δεν είναι του "
+"συστήματος ή εξωτερικούς δίσκους επιτρέπει την επαναφορά του συστήματος "
+"ακόμη κι αν ο δίσκος του συστήματος καταστραφεί ή διαμορφωθεί εκ νέου."
 
 #: src/AppConsole.vala:292
 msgid "Snapshots cannot be created in Live CD mode"
@@ -2276,8 +2277,8 @@ msgid ""
 "Snapshots will be created at selected intervals if snapshot disk has enough "
 "space (> 1 GB)"
 msgstr ""
-"Τα στιγμιότυπα θα δημιουργούνται στα επιλεγμένα χρονικά διαστήματα αν ο "
-"δίσκος των στιγμιοτύπων διαθέτει αρκετό ελεύθερο χώρο (>1 GB)"
+"Τα στιγμιότυπα θα δημιουργούνται στα επιλεγμένα χρονικά διαστήματα εφόσον ο "
+"δίσκος των στιγμιότυπων διαθέτει επαρκή χώρο (>1 GB)."
 
 #: src/Gtk/SnapshotListBox.vala:291
 msgid "Snapshots with comments are not auto-deleted"
@@ -2293,7 +2294,7 @@ msgstr "Καθορισμός συσκευής για την εγκατάστασ
 
 #: src/AppConsole.vala:379
 msgid "Specify snapshot to restore"
-msgstr "Καθορισμός στιγμιότυπου για επαναφορά"
+msgstr "Καθορισμός στιγμιότυπου προς επαναφορά"
 
 #: src/AppConsole.vala:380
 msgid "Specify target device"
@@ -2359,21 +2360,21 @@ msgstr "Σύστημα"
 
 #: src/Gtk/MainWindow.vala:906
 msgid "System Restore Utility"
-msgstr "Πρόγραμμα Επαναφοράς Συστήματος"
+msgstr "Εργαλείο επαναφοράς συστήματος"
 
 #: src/Gtk/FinishBox.vala:82
 msgid "System can be rolled-back to a previous date by restoring a snapshot."
 msgstr ""
-"Το σύστημα μπορεί να επανέλθει σε προηγούμενη ημερομηνία με την επαναφορά "
-"ενός στιγμιότυπου."
+"Μπορείτε να επαναφέρετε το σύστημα σε μια προηγούμενη ημερομηνία με την "
+"ανάκτηση ενός στιγμιότυπου."
 
 #: src/Core/Main.vala:2514
 msgid "System will reboot after files are restored"
-msgstr "Η συσκευή θα επανεκκινηθεί μετά την αποκατάσταση των αρχείων"
+msgstr "Η συσκευή θα επανεκκινηθεί μετά την επαναφορά των αρχείων"
 
 #: src/Core/Main.vala:2464
 msgid "System will reboot after files are restored."
-msgstr "Η συσκευή θα επανεκκινηθεί μετά την αποκατάσταση των αρχείων."
+msgstr "Η συσκευή θα επανεκκινηθεί μετά την επαναφορά των αρχείων."
 
 #: src/Core/Main.vala:1384 src/Core/Main.vala:1458
 msgid "Tagged snapshot"
@@ -2408,11 +2409,13 @@ msgstr ""
 
 #: src/Core/Main.vala:500
 msgid "The system partition has an unsupported subvolume layout."
-msgstr "Η κατάτμηση συστήματος έχει μη υποστηριζόμενη διάταξη υπο-όγκων."
+msgstr ""
+"Το διαμέρισμα συστήματος δεν διαθέτει υποστηριζόμενη διάταξη υποτόμων."
 
 #: src/Core/Main.vala:3804
 msgid "The target partition has an unsupported subvolume layout."
-msgstr "Η κατάτμηση συστήματος έχει μη-υποστηριζόμενη διάταξη υπο-όγκων."
+msgstr ""
+"Το διαμέρισμα προορισμού δεν διαθέτει υποστηριζόμενη διάταξη υποτόμων."
 
 #: src/Gtk/BackupDeviceBox.vala:516
 #, c-format
@@ -2446,7 +2449,7 @@ msgstr "Χρονικό αποτύπωμα"
 #, c-format
 msgid "To restore with default options, press the ENTER key for all prompts!"
 msgstr ""
-"Για να κάνετε επαναφορά στις προεπιλογές, πατήστε το πλήκτρο ENTER για όλα "
+"Για να κάνετε επαναφορά με τις προεπιλογές, πατήστε το πλήκτρο ENTER για όλα "
 "τα μηνύματα προτροπής!"
 
 #: src/Gtk/BackupDeviceBox.vala:191 src/Gtk/SettingsWindow.vala:87
@@ -2487,7 +2490,7 @@ msgstr "Μη κοινόχρηστο"
 
 #: src/Gtk/RestoreDeviceBox.vala:508 src/Core/Main.vala:3808
 msgid "Unsupported Subvolume Layout"
-msgstr "Μη-υποστηριζόμενη Διάταξη Subvolume"
+msgstr "Μη υποστηριζόμενη διάταξη υποτόμων"
 
 #: src/Gtk/BootOptionsBox.vala:150
 msgid "Update GRUB menu"
@@ -2560,11 +2563,11 @@ msgstr "Διανομέας"
 
 #: src/Gtk/SnapshotListBox.vala:330
 msgid "View Rsync Log for Create"
-msgstr "Προβολή αρχείου καταγραφής Rsync για τη Δημιουργία"
+msgstr "Προβολή αρχείου καταγραφής Rsync για τη δημιουργία"
 
 #: src/Gtk/SnapshotListBox.vala:337
 msgid "View Rsync Log for Restore"
-msgstr "Προβολή αρχείου καταγραφής Rsync για την Επαναφορά"
+msgstr "Προβολή αρχείου καταγραφής Rsync για την επαναφορά"
 
 #: src/Gtk/MainWindow.vala:356
 msgid "View TimeShift Logs"
@@ -2580,7 +2583,7 @@ msgstr "Φυλλομετρητές"
 
 #: src/Gtk/SnapshotListBox.vala:302 src/Core/Tags.vala:41
 msgid "Weekly"
-msgstr "Εβδομαδιαίως"
+msgstr "Εβδομαδιαία"
 
 #: src/Core/Main.vala:1270
 msgid "Weekly snapshot failed!"
@@ -2609,9 +2612,9 @@ msgid ""
 "later if required, to 'undo' the restore."
 msgstr ""
 "Μπορείτε να συνεχίσετε τις εργασίες σας στο τρέχον σύστημα. Κατόπιν "
-"επανεκκίνησης, το τρέχον σύστημα θα είναι ορατό ως ένα νέο στιγμιότυπο. Αυτό "
-"το στιγμιότυπο μπορεί να επανέλθει αργότερα, αν χρειαστεί, αναιρώντας την "
-"επαναφορά."
+"επανεκκίνησης, το τρέχον σύστημα θα είναι ορατό ως νέο στιγμιότυπο. Μπορείτε "
+"να ανακτήσετε αυτό το στιγμιότυπο αργότερα, εφόσον χρειαστεί, ώστε να "
+"«αναιρέσετε» την επαναφορά."
 
 #: src/AppConsole.vala:1063
 #, c-format
@@ -2628,8 +2631,8 @@ msgid ""
 "[For Experienced Users] Change these settings if the restored system fails "
 "to boot."
 msgstr ""
-"[Για έμπειρους χρήστες] Αλλάξτε αυτές τις ρυθμίσεις εάν το σύστημα που έχει "
-"αποκατασταθεί δεν μπορεί να εκκινήσει."
+"[Για έμπειρους χρήστες] Αλλάξτε αυτές τις ρυθμίσεις αν αποτύχει η εκκίνηση "
+"του ανακτηθέντος συστήματος."
 
 #: src/Utility/AppLock.vala:54
 msgid "[Warning] Deleted invalid lock"

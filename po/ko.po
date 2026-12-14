@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: timeshift\n"
 "Report-Msgid-Bugs-To: teejee2008@gmail.com\n"
 "POT-Creation-Date: 2026-11-13 12:19+0000\n"
-"PO-Revision-Date: 2026-11-23 09:42+0000\n"
-"Last-Translator: Jung-Kyu Park <bagjunggyu@gmail.com>\n"
+"PO-Revision-Date: 2026-12-04 09:07+0000\n"
+"Last-Translator: Park JungKyu <bagjunggyu@gmail.com>\n"
 "Language-Team: Korean <ko@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-11-24 11:59+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:48+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 "Language: ko\n"
 
 #: src/AppConsole.vala:630
@@ -73,7 +73,7 @@ msgstr "<b>메모</b> (더블 클릭하여 편집)"
 #: src/Gtk/ScheduleBox.vala:128
 msgid ""
 "A maintenance task runs once every hour and creates snapshots as needed."
-msgstr "유지보수 작업이 한시간마다 실행되고 필요하면 스냅샷을 생성합니다."
+msgstr "유지 보수 작업은 1시간마다 한 번씩 실행되며, 필요하면 스냅샷을 만듭니다."
 
 #: src/AppConsole.vala:716 src/AppConsole.vala:785 src/AppConsole.vala:929
 #: src/AppConsole.vala:1032 src/AppConsole.vala:1083 src/AppConsole.vala:1129
@@ -250,7 +250,7 @@ msgstr "Bittorrent 클라이언트"
 
 #: src/Gtk/SnapshotListBox.vala:299 src/Core/Tags.vala:38
 msgid "Boot"
-msgstr "부트"
+msgstr "부팅"
 
 #: src/Gtk/RestoreDeviceBox.vala:485
 msgid "Boot device not selected"
@@ -258,16 +258,16 @@ msgstr "부팅 장치를 선택하지 않으셨습니다"
 
 #: src/Core/Main.vala:1177
 msgid "Boot snapshot failed!"
-msgstr "부트 스냅샷 만들기에 실패했습니다"
+msgstr "부팅 스냅샷 만들기에 실패했습니다"
 
 #: src/Gtk/ScheduleBox.vala:129
 msgid ""
 "Boot snapshots are created with a delay of 10 minutes after system startup."
-msgstr "시스템이 시작되고 10분 뒤에 부트 스냅샷이 생성됩니다."
+msgstr "시스템 시작 10분 후 부팅 스냅샷을 만듭니다."
 
 #: src/Core/Main.vala:1158
 msgid "Boot snapshots are enabled"
-msgstr "부트 스냅샷 만들기를 실행했습니다"
+msgstr "부팅 스냅샷을 활성화했습니다"
 
 #: src/Gtk/BootOptionsWindow.vala:46
 msgid "Bootloader Options"
@@ -405,7 +405,7 @@ msgstr "끝냄"
 
 #: src/Gtk/RestoreFinishBox.vala:78
 msgid "Completed With Errors"
-msgstr "완료되었습니다만, 에러가 있습니다."
+msgstr "작업이 끝났지만 오류가 있습니다"
 
 #: src/Gtk/RestoreWindow.vala:109 src/Gtk/RsyncLogBox.vala:87
 msgid "Confirm Actions"
@@ -483,7 +483,7 @@ msgstr "현재 시스템의 스냅샷 만들기"
 msgid ""
 "Create snapshots manually or enable scheduled snapshots to protect your "
 "system"
-msgstr "여러분의 시스템을 보호하시려면 수동으로 스냅샷을 만들거나 또는 스케줄에 따라 스냅샷을 만드세요"
+msgstr "시스템을 보호하시려면 수동으로 스냅샷을 만들거나 일정을 정해 스냅샷을 만드세요"
 
 #: src/Gtk/SnapshotBackendBox.vala:96
 msgid "Create snapshots using BTRFS"
@@ -696,7 +696,7 @@ msgstr "배포판"
 
 #: src/Gtk/MainWindow.vala:1018
 msgid "Enable scheduled snapshots to protect your system"
-msgstr "여러분의 시스템 보호를 위해 스냅샷 스케줄을 실행하세요"
+msgstr "시스템 보호를 위해 스냅샷 일정을 설정하세요"
 
 #: src/Utility/Device.vala:1490
 msgid "Encrypted Device"
@@ -1134,15 +1134,15 @@ msgstr "레이블"
 #: src/Core/Main.vala:1170
 #, c-format
 msgid "Last boot snapshot is %d hours old"
-msgstr "마지막 부트 스냅샷을 만든 지 %d 시간 됐습니다"
+msgstr "마지막 부팅 스냅샷을 만든 지 %d시간 지났습니다"
 
 #: src/Core/Main.vala:1165
 msgid "Last boot snapshot is older than system start time"
-msgstr "마지막 부트 스냅샷을 만든 시간이 시스템 시작 시각보다 오래되었습니다"
+msgstr "마지막 부팅 스냅샷은 시스템이 시작되기 전에 만들어졌습니다."
 
 #: src/Core/Main.vala:1161
 msgid "Last boot snapshot not found"
-msgstr "마지막 부트 스냅샷을 찾을 수 없습니다"
+msgstr "마지막 부팅 스냅샷을 찾을 수 없습니다"
 
 #: src/Core/Main.vala:1232
 #, c-format
@@ -1588,7 +1588,7 @@ msgstr "GRUB2 부트로더를 다시 설치할까요?"
 
 #: src/Core/Main.vala:2576
 msgid "Re-installing GRUB2 bootloader..."
-msgstr "GRUB2 부트로더를 재설치하는 중입니다..."
+msgstr "GRUB2 부트로더를 다시 설치하고 있습니다..."
 
 #: src/Gtk/BootOptionsBox.vala:120
 msgid "Re-installs the GRUB2 bootloader on the selected device."
@@ -1779,26 +1779,26 @@ msgstr "일정 관리"
 
 #: src/Core/Main.vala:278
 msgid "Scheduled snapshot in progress..."
-msgstr "스냅샷 스케줄을 진행하고 있습니다..."
+msgstr "예약된 스냅샷을 만들고 있습니다..."
 
 #: src/Gtk/ScheduleBox.vala:283 src/Gtk/MainWindow.vala:1017
 #: src/Core/Main.vala:1312
 msgid "Scheduled snapshots are disabled"
-msgstr "스냅샷 스케줄이 해제됐습니다"
+msgstr "스냅샷 일정이 해제됐습니다"
 
 #: src/Gtk/FinishBox.vala:78
 msgid "Scheduled snapshots are disabled. It's recommended to enable it."
-msgstr "스냅샷 스케줄이 해제되었습니다. 설정하시길 권장해드립니다."
+msgstr "스냅샷 일정이 해제되었습니다. 설정하시길 권해 드립니다."
 
 #: src/Gtk/ScheduleBox.vala:276
 msgid "Scheduled snapshots are enabled"
-msgstr "스냅샷 스케줄이 설정되었습니다"
+msgstr "스냅샷 일정이 설정되었습니다"
 
 #: src/Gtk/FinishBox.vala:75
 msgid ""
 "Scheduled snapshots are enabled. Snapshots will be created automatically for "
 "selected levels."
-msgstr "예약된 스냅샷이 활성화되었습니다. 선택한 주기에 따라 스냅샷이 자동으로 생성됩니다."
+msgstr "스냅샷 일정을 만들었습니다. 선택한 주기에 따라 스냅샷이 자동으로 생성됩니다."
 
 #: src/AppConsole.vala:905
 #, c-format
@@ -1896,7 +1896,7 @@ msgstr "파일이 복원될 장치를 선택하세요."
 
 #: src/Gtk/ScheduleBox.vala:284
 msgid "Select the intervals for creating snapshots"
-msgstr "스냅샷을 만들 스케줄을 설정하세요"
+msgstr "스냅샷을 만들 주기를 설정하세요"
 
 #: src/Gtk/ExcludeBox.vala:283
 msgid "Select the items to be removed from the list"
@@ -2165,13 +2165,13 @@ msgstr "라이브 CD 모드에서는 스냅샷이 만들어지지 않습니다"
 
 #: src/Gtk/MainWindow.vala:1009
 msgid "Snapshots will be created at selected intervals"
-msgstr "설정한 스케줄대로 스냅샷이 만들어지게 됩니다"
+msgstr "설정한 일정 대로 스냅샷이 만들어지게 됩니다"
 
 #: src/Gtk/ScheduleBox.vala:277
 msgid ""
 "Snapshots will be created at selected intervals if snapshot disk has enough "
 "space (> 1 GB)"
-msgstr "디스크 공간이 충분하다면 설정한 스케줄대로 스냅샷이 만들어지게 됩니다 (> 1 GB)"
+msgstr "디스크 공간이 충분하다면 설정한 일정 대로 스냅샷이 만들어지게 됩니다 (> 1 GB)"
 
 #: src/Gtk/SnapshotListBox.vala:291
 msgid "Snapshots with comments are not auto-deleted"
@@ -2183,7 +2183,7 @@ msgstr "백업 도구 지정하기 (기본: 설정값)"
 
 #: src/AppConsole.vala:381
 msgid "Specify device for installing GRUB2 bootloader"
-msgstr "GRUB2 부트로더를 설치할 장치를 지정하십시오"
+msgstr "GRUB2 부트로더를 설치할 장치를 지정하세요"
 
 #: src/AppConsole.vala:379
 msgid "Specify snapshot to restore"
@@ -2201,7 +2201,7 @@ msgstr "상태"
 
 #: src/Gtk/ScheduleBox.vala:114
 msgid "Stop cron emails for scheduled tasks"
-msgstr "예약된 작업에 대한 백업 작업 이메일 중단"
+msgstr "예약된 작업에 대한 이메일 알림 중지"
 
 #: src/Gtk/RestoreDeviceBox.vala:101
 msgid "Subvolume"
@@ -2257,7 +2257,7 @@ msgstr "시스템 복원 도구"
 
 #: src/Gtk/FinishBox.vala:82
 msgid "System can be rolled-back to a previous date by restoring a snapshot."
-msgstr "스냅샷 복원으로 시스템을 이전 날짜로 롤백 할 수 있습니다."
+msgstr "스냅샷 복원으로 시스템을 이전 날짜로 되돌릴 수 있습니다."
 
 #: src/Core/Main.vala:2514
 msgid "System will reboot after files are restored"

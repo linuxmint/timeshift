@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2026-11-13 12:19+0000\n"
-"PO-Revision-Date: 2026-11-15 07:39+0000\n"
+"PO-Revision-Date: 2026-12-08 11:47+0000\n"
 "Last-Translator: Avi Markovitz <avi.markovitz@gmail.com>\n"
 "Language-Team: Hebrew <he@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:00+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:48+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
 #: src/AppConsole.vala:630
 #, c-format
@@ -29,7 +29,7 @@ msgstr ""
 #: src/Core/SnapshotRepo.vala:556
 #, c-format
 msgid "%d snapshots, %s free"
-msgstr "%d תמונות־חטף מערכת, %s פנויים"
+msgstr "%d תצלום־מצב, %s פנויים"
 
 #: src/AppConsole.vala:949
 #, c-format
@@ -67,12 +67,12 @@ msgstr "/home ממופה להתקן"
 
 #: src/Gtk/SnapshotListBox.vala:291
 msgid "<b>Comments</b> (double-click to edit)"
-msgstr "<b>הערות</b> (לחיצה כפולה לעריכה)"
+msgstr "<b>הערות</b> (הקשה כפולה לעריכה)"
 
 #: src/Gtk/ScheduleBox.vala:128
 msgid ""
 "A maintenance task runs once every hour and creates snapshots as needed."
-msgstr "משימת אחזקה מופעלת בכול שעה ויוצרת תמונות־חטף על פי הצורך."
+msgstr "משימת תחזוקה שמופעלת כל שעה ויוצרת תצלום־מצב לפי הצורך."
 
 #: src/AppConsole.vala:716 src/AppConsole.vala:785 src/AppConsole.vala:929
 #: src/AppConsole.vala:1032 src/AppConsole.vala:1083 src/AppConsole.vala:1129
@@ -114,7 +114,7 @@ msgstr "הוספת קבצים"
 
 #: src/AppConsole.vala:374
 msgid "Add tags to snapshot (default: O)"
-msgstr "הוספת תגים לתמונות־חטף (ברירת מחדל: O)"
+msgstr "הוספת תגים לתצלום־מצב (ברירת מחדל: O)"
 
 #: src/Utility/CronTab.vala:312
 msgid "Added cron task"
@@ -138,9 +138,8 @@ msgid ""
 "are incremental. Unchanged files will be hard-linked from the previous "
 "snapshot if available."
 msgstr ""
-"כל הקבצים מועתקים בעת יצירת תמונת־חטף ראשונה. תמונות־חטף עוקבות הן תוספתיות. "
-"קבצים בהם לא נעשו שינויים יקושרו בקישור־קשיח לתמונת־החטף הקודמת ככול שכזו "
-"זמינה."
+"כל הקבצים מועתקים בעת יצירת תצלום־המצב הראשון. תצלומי המצב הבאים הם מצטברים. "
+"קבצים שלא השתנו יקושרו בקישור קשיח (Hard-link) מתצלום־המצב הקודם, אם קיים."
 
 #: src/Gtk/RestoreDeviceBox.vala:486
 msgid ""
@@ -156,7 +155,7 @@ msgstr ""
 
 #: src/Core/Main.vala:270
 msgid "Another instance of Timeshift is creating a snapshot."
-msgstr "אדגם טיימשיפט נוסף יוצר תמונת־חטף מערכת."
+msgstr "עותק אחר של טיימשיפט כבר יוצר תצלום־מצב."
 
 #: src/Utility/AppLock.vala:49
 msgid "Another instance of this application is running"
@@ -192,7 +191,7 @@ msgstr "היישום יבצע יציאה."
 
 #: src/Gtk/MainWindow.vala:558
 msgid "Are you sure you want to delete this snapshot?"
-msgstr "האם למחוק תצלום־חטף זה?"
+msgstr "למחוק תצלום־מצב זה?"
 
 #: src/Gtk/MainWindow.vala:319
 msgid "Available"
@@ -204,7 +203,7 @@ msgstr "BTRFS"
 
 #: src/Gtk/SnapshotBackendBox.vala:174
 msgid "BTRFS Snapshots"
-msgstr "תמונות־חטף BTRFS"
+msgstr "תצלום־מצב למחיצות BTRFS"
 
 #: src/Core/Main.vala:2310 src/Core/Main.vala:2314
 msgid "BTRFS device is not mounted"
@@ -214,7 +213,8 @@ msgstr "לא נמצא התקן BTRFS"
 msgid ""
 "BTRFS snapshots are saved on system partition. Other partitions are not "
 "supported."
-msgstr "תמונות־חטף BTRFS נשמרות במחיצת המערכת. מחיצות אחרות לא נתמכות."
+msgstr ""
+"תמונות מצב למחיצות BTRFS נשמרות במחיצת המערכת. אין תמיכה במחיצות אחרות."
 
 #: src/Gtk/FinishBox.vala:92
 msgid ""
@@ -223,9 +223,9 @@ msgid ""
 "snapshots to an external non-system disk in RSYNC mode to guard against disk "
 "failures."
 msgstr ""
-"תמונות־חטף BTRFS נשמרים בכונן בו הם נוצרים. במידה וכונן המערכת כושל, "
-"תמונות־החטף והמערכת כולה, יואבדו. להתגונן מפני כשלי כונן, נא לשמור "
-"תמונות־חטף בכונן חיצוני, שאינו כונן מערכת, במצב RSYNC."
+"תמונות מצב למחיצות BTRFS נשמרות בכונן בו הן נוצרות. אם יארע כשל בכונן "
+"המערכת, תמונות המצב יאבדו יחד עם המערכת. מומלץ לשמור תמונות מצב בכונן חיצוני "
+"שאינו משמש להפעלת המערכת במצב RSYNC כדי למנוע מקרים שכאלה עם כשל בכונן."
 
 #: src/Gtk/SetupWizardWindow.vala:90
 msgid "Backend"
@@ -257,16 +257,16 @@ msgstr "לא נבחר התקן אתחול  (boot)"
 
 #: src/Core/Main.vala:1177
 msgid "Boot snapshot failed!"
-msgstr "תמונת־חטף אתחול (boot) כשלה!"
+msgstr "נכשל האתחול מתמונת המצב!"
 
 #: src/Gtk/ScheduleBox.vala:129
 msgid ""
 "Boot snapshots are created with a delay of 10 minutes after system startup."
-msgstr "תמונות־חטף 'אתחול' נוצרות בהשהשיה בת 10 דקות מאתחול המערכת."
+msgstr "תצלומי־מצב 'אתחול' נוצרים בהשהיה של 10 דקות לאחר הפעלת המערכת."
 
 #: src/Core/Main.vala:1158
 msgid "Boot snapshots are enabled"
-msgstr "תמונות־חטף אתחול (boot) מאופשרות"
+msgstr "תצלומי־מצב מאופשרים"
 
 #: src/Gtk/BootOptionsWindow.vala:46
 msgid "Bootloader Options"
@@ -286,7 +286,7 @@ msgstr "עיון בקבצים"
 
 #: src/Gtk/MainWindow.vala:167
 msgid "Browse selected snapshot"
-msgstr "דפדוף בתמונות־חטף שנבחרו"
+msgstr "עיון תצלום־מצב שנבחר"
 
 #: src/Core/Main.vala:2776
 msgid "Building file list..."
@@ -314,13 +314,13 @@ msgid ""
 "issues. After cancelling, you need to restore another snapshot, to bring the "
 "system to a consistent state. Click Yes to confirm."
 msgstr ""
-"ביטול תהליך השחזור ישאיר את מערכת היעד במצב לא יציב. ייתכן שהמערכת תיכשל "
-"באתחול או עלולה להיתקל בבעיות שונות. לאחר הביטול, יש לשחזר תמונת־חטף נוספת, "
-"כדי להביא את המערכת למצב ימיב. נא להקיש על 'כן' כדי לאשר."
+"ביטול תהליך השחזור ישאיר את מערכת היעד במצב לא עקבי. המערכת עלולה להיכשל בעת "
+"האתחול או שעלולות להתעורר בעיות שונות. לאחר הביטול, נדרש לשחזר תצלום־מצב אחר "
+"כדי להשיב את המערכת למצב עקבי. לאישור, יש ללחוץ על 'כן'."
 
 #: src/Gtk/MainWindow.vala:544
 msgid "Cannot Delete Live Snapshot"
-msgstr "לא ניתן למחוק תמונת־חטף 'חיות'"
+msgstr "לא ניתן למחוק תצלום־מצב 'חי'"
 
 #: src/Gtk/RestoreBox.vala:125 src/Gtk/BackupBox.vala:90
 #: src/Gtk/RsyncLogBox.vala:380 src/Gtk/RsyncLogBox.vala:383
@@ -427,7 +427,7 @@ msgstr "לא ניתן למצוא קובץ"
 
 #: src/AppConsole.vala:749
 msgid "Could not find snapshot"
-msgstr "לא ניתן למצוא תמונת_חטף מערכת"
+msgstr "לא נמצא תצלום־מצב"
 
 #: src/Core/Main.vala:3240
 msgid "Could not find system subvolume"
@@ -435,7 +435,7 @@ msgstr "לא ניתן למצוא תת־כרך מערכת"
 
 #: src/Core/Main.vala:3268
 msgid "Could not find system subvolumes for creating pre-restore snapshot"
-msgstr "לא ניתן למצוא תתי־כרך מערכת לייצירת תמונת־חטף קדם שחזור"
+msgstr "לא נמצאו תת־כרכי מערכת ליצירת תצלום־מצב קדם־שחזור"
 
 #: src/Gtk/MainWindow.vala:136 src/Gtk/RsyncLogBox.vala:366
 #: src/Gtk/RsyncLogBox.vala:570
@@ -445,54 +445,54 @@ msgstr "יצירה"
 
 #: src/Gtk/BackupWindow.vala:63
 msgid "Create Snapshot"
-msgstr "יצירת תמונת־חטף"
+msgstr "יצירת תצלום־מצב"
 
 #: src/Gtk/ScheduleBox.vala:104
 msgid "Create one per boot"
-msgstr "יצירת תמונת־חטף אחת לכל אתחול (boot)"
+msgstr "יצירת תמונת מצב אחת בכל אתחול של המערכת"
 
 #: src/Gtk/ScheduleBox.vala:84
 msgid "Create one per day"
-msgstr "יצירת תמונת־חטף אחת לכל יום"
+msgstr "יצירת תמונת מצב אחת ביום"
 
 #: src/Gtk/ScheduleBox.vala:94
 msgid "Create one per hour"
-msgstr "יצירת תמונת־חטף אחת לכל שעה"
+msgstr "יצירת תמונת מצב אחת בכל שעה"
 
 #: src/Gtk/ScheduleBox.vala:64
 msgid "Create one per month"
-msgstr "יצירת תמונת־חטף אחת לכל חודש"
+msgstr "יצירת תמונת מצב אחת בכל חודש"
 
 #: src/Gtk/ScheduleBox.vala:74
 msgid "Create one per week"
-msgstr "יצירת תמונת־חטף אחת לכל שבוע"
+msgstr "יצירת תמונת מצב אחת לכל שבוע"
 
 #: src/AppConsole.vala:372
 msgid "Create snapshot (even if not scheduled)"
-msgstr "יצירת תמונת־חטף (גם אם לא תוזמנה)"
+msgstr "יצירתתצלום־מצב (גם אם לא תוזמנה)"
 
 #: src/AppConsole.vala:371
 msgid "Create snapshot if scheduled"
-msgstr "יצירת תמונת־חטף ככל שתוזמנה"
+msgstr "יצירת תצלום־מצב ככל שתוזמנה"
 
 #: src/Gtk/MainWindow.vala:137
 msgid "Create snapshot of current system"
-msgstr "יצירת תמונת־חטף למערכת נוכחית"
+msgstr "יצירת תצלום־מצב של המערכת הנוכחית"
 
 #: src/Gtk/MainWindow.vala:1024
 msgid ""
 "Create snapshots manually or enable scheduled snapshots to protect your "
 "system"
 msgstr ""
-"יצירת תמונת־חטף באופן ידני, או, אפשור תזמון תמונות־חטף להגנה על המערכת"
+"ייצירת תצלום־מצב באופן ידני או איפשור תזמון יצירת תצלום־מצבב להגנה על המערכת"
 
 #: src/Gtk/SnapshotBackendBox.vala:96
 msgid "Create snapshots using BTRFS"
-msgstr "יצירת תמונת־חטף תוך שימוש ב־BTRFS"
+msgstr "יצירת תצלום־מצבב באמצעות BTRFS"
 
 #: src/Gtk/SnapshotBackendBox.vala:78
 msgid "Create snapshots using RSYNC tool and hard-links"
-msgstr "יצירת תמונת־חטף תוך שימוש בכלי RSYNC וקישורים קשיחים"
+msgstr "יצירת תצלום־מצב באמצעות כלי RSYNC וקישורים קשיחים"
 
 #: src/Gtk/RestoreBox.vala:123 src/Gtk/BackupBox.vala:88
 #: src/Gtk/RsyncLogBox.vala:366 src/Gtk/RsyncLogBox.vala:570
@@ -511,15 +511,15 @@ msgstr "מחיצה נוצרה"
 
 #: src/Core/Main.vala:3290
 msgid "Created pre-restore snapshot"
-msgstr "תמונת־חטף קדם שחזור נוצרה"
+msgstr "נוצר תצלום־מצב קדם שחזור"
 
 #: src/Core/Main.vala:1782
 msgid "Created subvolume snapshot"
-msgstr "תמונת־חטף תת־כרך נוצרה"
+msgstr "נוצר תצלום־מצב תת־כרך"
 
 #: src/Gtk/BackupBox.vala:71
 msgid "Creating Snapshot..."
-msgstr "יצירת תמונת־חטף..."
+msgstr "מתבצת יצירת תצלום־מצב..."
 
 #: src/Core/Main.vala:1720
 msgid "Creating new backup..."
@@ -527,11 +527,11 @@ msgstr "יצירת גיבוי חדש..."
 
 #: src/Core/Main.vala:1573
 msgid "Creating new snapshot..."
-msgstr "יצירת תמונת־חטף חדשה..."
+msgstr "מתבצת יצירת תצלום־מצב חדש..."
 
 #: src/Core/Main.vala:3218
 msgid "Creating pre-restore snapshot from system subvolumes..."
-msgstr "יצירת תמונת־חטף קדם שחזור מתתי־כרך מערכת..."
+msgstr "מתבצת יצירת תצלום־מצב חדש קדם שחזור תתי־כרכי המערכת..."
 
 #: src/Core/Main.vala:3891
 msgid "Critical Error"
@@ -559,11 +559,11 @@ msgstr "יומי"
 
 #: src/Core/Main.vala:1239
 msgid "Daily snapshot failed!"
-msgstr "תמונת־חטף יומית כשלה!"
+msgstr "תצלום־מצב יומי כשל!"
 
 #: src/Core/Main.vala:1220
 msgid "Daily snapshots are enabled"
-msgstr "אופשרו תמונות־חטף יומיות"
+msgstr "תצלום־מצב יומי מאופשר"
 
 #: src/Core/Main.vala:2380
 msgid "Data will be modified on following devices:"
@@ -582,19 +582,19 @@ msgstr "מחיקה"
 
 #: src/Gtk/DeleteWindow.vala:62
 msgid "Delete Snapshots"
-msgstr "מחיקת תמונות־חטף"
+msgstr "מחיקת תצלומי־מצב"
 
 #: src/AppConsole.vala:386
 msgid "Delete all snapshots"
-msgstr "מחיקת כל תמונות־החטף"
+msgstr "מחיקת כל תצלומי־המצב"
 
 #: src/Gtk/MainWindow.vala:157
 msgid "Delete selected snapshot"
-msgstr "מחיקת תמונות־חטף שנבחרו"
+msgstr "מחיקת כל תצלומי־המצב שנבחרו"
 
 #: src/AppConsole.vala:385
 msgid "Delete snapshot"
-msgstr "מחיקת תמונת־חטף"
+msgstr "מחיקת תצלום־מצב"
 
 #: src/Gtk/RestoreBox.vala:124 src/Gtk/BackupBox.vala:89
 #: src/Gtk/RsyncLogBox.vala:370 src/Gtk/RsyncLogBox.vala:574
@@ -614,7 +614,7 @@ msgstr "תת־כרך נמחק"
 
 #: src/Gtk/DeleteBox.vala:58
 msgid "Deleting Snapshots..."
-msgstr "מתבצעת מחיקת תמונות־חטף..."
+msgstr "מתבצעת מחיקת תצלומי־מצב..."
 
 #: src/Core/Subvolume.vala:141
 #, c-format
@@ -673,7 +673,7 @@ msgstr "להתקנים המוצגים מעלה, מערכת קבצים לינוק
 
 #: src/Gtk/RestoreDeviceBox.vala:84
 msgid "Devices from which snapshot was created are pre-selected."
-msgstr "התקנים מהם נוצרו תמונות־החטף נבחרו מראש."
+msgstr "ההתקנים שמהם נוצר תצלום־המצב נבחרו מראש."
 
 #: src/AppConsole.vala:335
 msgid "Devices with Linux file systems"
@@ -698,7 +698,7 @@ msgstr "הפצה"
 
 #: src/Gtk/MainWindow.vala:1018
 msgid "Enable scheduled snapshots to protect your system"
-msgstr "נא לאפשר תמונות־חטף מתוזמנות להגנה על המערכת"
+msgstr "מומלץ לתזמן יצירת תמונות מצב כדי להגן על המערכת שלך"
 
 #: src/Utility/Device.vala:1490
 msgid "Encrypted Device"
@@ -726,7 +726,7 @@ msgstr "נא להזין משפט־ססמה לשחרור נעילת '%s'"
 #: src/AppConsole.vala:777
 #, c-format
 msgid "Enter snapshot number (a=Abort, p=Previous, n=Next)"
-msgstr "נא להזין מספר תמונת־חטף (a=נטישה, p=הקודם, n=הבא)"
+msgstr "אפשור תצלומי־מצב מתוזמנים להגנה על המערכת"
 
 #: src/Gtk/ExcludeBox.vala:231
 msgid "Enter the pattern to exclude (Ex: *.mp3, *.bak)"
@@ -795,15 +795,15 @@ msgstr "יצירת מחיצה כשלה"
 
 #: src/Core/Main.vala:1689
 msgid "Failed to create new snapshot"
-msgstr "יצירת תמונת־חטף חדשה כשלה"
+msgstr "יצירת תצלום־מצב חדש כשלה"
 
 #: src/Core/Main.vala:1451
 msgid "Failed to create snapshot"
-msgstr "יצירת תמונת־חטף כשלה"
+msgstr "יצירת תצלום־מצב כשלה"
 
 #: src/Core/Main.vala:1778
 msgid "Failed to create subvolume snapshot"
-msgstr "יצירת תמונת־חטף תת־כרך כשלה"
+msgstr "יצירת תצלום־מצב תת־כרך כשלה"
 
 #: src/Core/SnapshotRepo.vala:912 src/Core/SnapshotRepo.vala:916
 msgid "Failed to create symlinks"
@@ -819,11 +819,11 @@ msgstr "יצירת קישורים־סימליים כשלה"
 
 #: src/Core/Subvolume.vala:161
 msgid "Failed to delete snapshot nested subvolume"
-msgstr "מחיקת תמונת־חטף תת־כרך מקנן,  כשלה"
+msgstr "מחיקת תת־הכרך המקונן של תצלום־המצב כשלה"
 
 #: src/Core/Subvolume.vala:175
 msgid "Failed to delete snapshot subvolume"
-msgstr "מחיקת תמונת־חטף תת־כרך כשלה"
+msgstr "מחיקת תת־הכרך של תצלום־המצב כשלה"
 
 #: src/Core/SnapshotRepo.vala:928
 msgid "Failed to delete symlinks"
@@ -860,7 +860,7 @@ msgstr "העברת קובץ כשלה"
 
 #: src/Core/Main.vala:3255
 msgid "Failed to move system subvolume to snapshot directory"
-msgstr "העברת תת־כרך מערכת למחיצת תמונות־חטף כשלה"
+msgstr "העברת תת־כרך מערכת למחיצת תצלום־מצב כשלה"
 
 #: src/Core/Main.vala:4152
 msgid "Failed to query subvolume list"
@@ -891,7 +891,7 @@ msgstr "הסרת משימת cron כשלה"
 #: src/Core/Snapshot.vala:516 src/Core/Snapshot.vala:528
 #: src/Core/Snapshot.vala:536
 msgid "Failed to remove snapshot"
-msgstr "הסרת תמונת־חטף כשלה"
+msgstr "הסרת תצלום־מצב כשלה"
 
 #: src/Core/Subvolume.vala:267
 msgid "Failed to restore system subvolume"
@@ -921,7 +921,7 @@ msgstr "כתיבה לקובץ כשלה"
 
 #: src/Gtk/RsyncLogBox.vala:122
 msgid "File (snapshot)"
-msgstr "קובץ (תמונת־חטף)"
+msgstr "קובץ (תצלום־מצב)"
 
 #: src/Gtk/RsyncLogBox.vala:119
 msgid "File (system)"
@@ -980,11 +980,11 @@ msgstr "פיירפוקס, כרומיום, כרום, אופרה, אפיפני, מ
 
 #: src/Core/SnapshotRepo.vala:583
 msgid "First snapshot requires:"
-msgstr "דרישות לתמונת־חטף ראשונה:"
+msgstr "דרישות לתצלום־מצב ראשון:"
 
 #: src/Core/Main.vala:3188
 msgid "Found existing pre-restore snapshot"
-msgstr "נמצאו תמונות־חטף קדם שחזור קיימות"
+msgstr "נמצא תצלום־מצב קדם־שחזור קיים"
 
 #: src/Gtk/BackupDeviceBox.vala:216
 msgid "Free"
@@ -1046,19 +1046,19 @@ msgstr "שעתי"
 
 #: src/Core/Main.vala:1208
 msgid "Hourly snapshot failed!"
-msgstr "תמונת־חטף שעתית כשלה!"
+msgstr "תצלום־מצב שעתי כשל!"
 
 #: src/Core/Main.vala:1189
 msgid "Hourly snapshots are enabled"
-msgstr "תמונת־חטף שעתית מאופשרת"
+msgstr "תצלום־מצב שעתי מאופשר"
 
 #: src/Gtk/RestoreFinishBox.vala:102
 msgid ""
 "If the restored system fails to boot, then boot from the Live CD/USB, "
 "install Timeshift, and try restoring another snapshot."
 msgstr ""
-"אם אתחול המערכת ששוחזרה כושל, נא לאתחל מ־'CD/USB חי', להתקין טיימשיפט ולנסות "
-"לשחזר תמונת־חטף אחרת."
+"אם המערכת המשוחזרת תיכשל באתחול, יש לאתחל מתוך תקליטור או כונן USB חי "
+"(Live), להתקין את Timeshift ולנסות לשחזר תצלום־מצב אחר."
 
 #: src/Core/Main.vala:2481
 msgid ""
@@ -1084,7 +1084,7 @@ msgstr "הכללת קבצים מוסתרים בלבד"
 
 #: src/Core/Main.vala:2295
 msgid "Invalid Snapshot"
-msgstr "תמונת־חטף לא תקינה"
+msgstr "תצלום־מצב לא תקין"
 
 #: src/AppConsole.vala:259
 #, c-format
@@ -1093,7 +1093,7 @@ msgstr "גורמי פקודת שורה לא תקינים"
 
 #: src/Gtk/MainWindow.vala:818
 msgid "Invalid snapshot"
-msgstr "תמונת־חטף לא תקינה"
+msgstr "תצלום־מצב לא תקין"
 
 #: src/Gtk/ExcludeBox.vala:282
 msgid "Items Not Selected"
@@ -1109,16 +1109,16 @@ msgid ""
 "etc. If un-checked, previous configuration files will be restored from "
 "snapshot."
 msgstr ""
-"לשמר קבצי תצורה של לקוחות ביטורנט, כמו: דלוג', טרנסמישן ועוד. אם תיבת הסימון "
-"לא מסומנת, קבצי תצורה קודמים ישוחזרו מתמונת־החטף."
+"שמירה על קובצי התצורה של לקוחות ביטורנט כגון Deluge‏, Transmission ועוד. אם "
+"אפשרות זו אינה מסומנת, קובצי התצורה הקודמים ישוחזרו מתוך תצלום־המצב."
 
 #: src/Gtk/RestoreExcludeBox.vala:85
 msgid ""
 "Keep configuration files for web browsers like Firefox and Chrome. If un-"
 "checked, previous configuration files will be restored from snapshot"
 msgstr ""
-"לשמר קבצי תצורת דפדפנים כמו: פיירפוקס וכרום. אם תיבת הסימון לא מסומנת, קבצי "
-"תצורה קודמים ישוחזרו מתמונת־החטף"
+"שמירה על קובצי התצורה של כפשפנים כגון Firefox, Chrome ועוד. אם אפשרות זו "
+"אינה מסומנת, קובצי התצורה הקודמים ישוחזרו מתוך תצלום־המצב."
 
 #: src/Gtk/RestoreDeviceBox.vala:244
 msgid "Keep on Root Device"
@@ -1141,28 +1141,28 @@ msgstr "תוית"
 #: src/Core/Main.vala:1170
 #, c-format
 msgid "Last boot snapshot is %d hours old"
-msgstr "תמונת־חטף שורש אחרונה היא בת %d שעות"
+msgstr "תצלום־מצב אתחול אחרון נוצר לפני %d שעות"
 
 #: src/Core/Main.vala:1165
 msgid "Last boot snapshot is older than system start time"
-msgstr "תמונת־חטף שורש אחרונה קודמת למועד אתחול מערכת אחרון"
+msgstr "תצלום־מצב אתחול אחרון קודם למועד אתחול המערכת"
 
 #: src/Core/Main.vala:1161
 msgid "Last boot snapshot not found"
-msgstr "תמונת־חטף אתחול אחרונה לא נמצאה"
+msgstr "תצלום־מצב אתחול אחרון לא נמצא"
 
 #: src/Core/Main.vala:1232
 #, c-format
 msgid "Last daily snapshot is %d hours old"
-msgstr "תמונת־חטף יומית אחרונה היא בת %d שעות"
+msgstr "תצלום־מצב יומי אחרון נוצר לפני %d שעות"
 
 #: src/Core/Main.vala:1227
 msgid "Last daily snapshot is more than 1 day old"
-msgstr "תמונת־חטף יומית אחרונה היא בת יותר מיום אחד"
+msgstr "תצלום־מצב יומי אחרון נוצר לפני יותר מיום אחד"
 
 #: src/Core/Main.vala:1223
 msgid "Last daily snapshot not found"
-msgstr "תמונת־חטף יומית אחרונה לא נמצאה"
+msgstr "תצלום־מצב יומי אחרון לא נמצא"
 
 #: src/Core/Main.vala:1201
 #, c-format
@@ -1201,17 +1201,17 @@ msgstr "תמונת־חטף שבועית אחרונה היא בת יותר משב
 
 #: src/Core/Main.vala:1254
 msgid "Last weekly snapshot not found"
-msgstr "תמונת־חטף שבועית אחרונה לא נמצאה"
+msgstr "תצלום־מצב שבועי אחרון לא נמצא"
 
 #: src/Gtk/MainWindow.vala:999
 #, c-format
 msgid "Latest snapshot"
-msgstr "תמונת־חטף אחרונה"
+msgstr "תצלום־מצב אחרון"
 
 #: src/Core/Main.vala:1634
 #, c-format
 msgid "Linking from snapshot"
-msgstr "קישור מתמונת־החטף"
+msgstr "קישור מתצלום־מצב"
 
 #: src/AppConsole.vala:366
 msgid "List"
@@ -1223,7 +1223,7 @@ msgstr "הצגת רשימת התקנים"
 
 #: src/AppConsole.vala:367
 msgid "List snapshots"
-msgstr "הצגת רשימת תמונת־חטף"
+msgstr "הצגת תצלומי־מצב"
 
 #: src/Gtk/MainWindow.vala:950
 msgid "Live USB Mode (Restore Only)"
@@ -1274,11 +1274,11 @@ msgstr "חודשי"
 
 #: src/Core/Main.vala:1282
 msgid "Monthly snapshot are enabled"
-msgstr "תמונת־חטף חודשית מאופשרת"
+msgstr "תצלום־מצב חודשי מאופשר"
 
 #: src/Core/Main.vala:1301
 msgid "Monthly snapshot failed!"
-msgstr "תמונת־חטף חודשית כשלה!"
+msgstr "תצלום־מצב חודשי כשל!"
 
 #: src/Core/Main.vala:2382 src/Core/Main.vala:2415
 msgid "Mount"
@@ -1286,11 +1286,11 @@ msgstr "עגינה"
 
 #: src/Core/Main.vala:3262
 msgid "Moved system subvolume to snapshot directory"
-msgstr "העברת תת־כרך מערכת למחיצת תמונות־חטף"
+msgstr "העברת תת־כרך מערכת למחיצת תצלום־מצב"
 
 #: src/Gtk/MainWindow.vala:794
 msgid "Multiple snapshots selected"
-msgstr "תמונת־חטף חודשית נבחרה"
+msgstr "נבחרו מספר תצלומי־מצב"
 
 #: src/Gtk/BackupDeviceBox.vala:236 src/Gtk/RsyncLogBox.vala:491
 #: src/AppConsole.vala:440
@@ -1312,32 +1312,32 @@ msgstr "ללא שינוי"
 
 #: src/Gtk/DeleteWindow.vala:335 src/Gtk/MainWindow.vala:613
 msgid "No Snapshots Selected"
-msgstr "לא נבחרה תמונת־חטף"
+msgstr "לא נבחרו תצלומי־מצב"
 
 #: src/Gtk/MainWindow.vala:1023
 msgid "No snapshots available"
-msgstr "אין תמונת־חטף זמינות"
+msgstr "אין תצלומי־מצב זמינים"
 
 #: src/Gtk/MainWindow.vala:967 src/AppConsole.vala:329
 #: src/Core/SnapshotRepo.vala:831
 msgid "No snapshots found"
-msgstr "לא נמצאו תמונות־חטף"
+msgstr "לא נמצאו תצלומי־מצב"
 
 #: src/AppConsole.vala:758
 msgid "No snapshots found on device"
-msgstr "לא נמצאו תמונות־חטף בהתקן"
+msgstr "לא נמצאו תצלומי־מצב בהתקן"
 
 #: src/Gtk/MainWindow.vala:534
 msgid "No snapshots on device"
-msgstr "אין תמונות־חטף בהתקן"
+msgstr "אין תצלומי־מצב בהתקן"
 
 #: src/Core/SnapshotRepo.vala:581
 msgid "No snapshots on this device"
-msgstr "אין תמונות־חטף בהתקן זה"
+msgstr "לא נמצאו תצלומי־מצב בהתקן זה"
 
 #: src/Gtk/MainWindow.vala:787
 msgid "No snapshots selected"
-msgstr "לא נבחרו תמונות־חטף בהתקן"
+msgstr "לא נבחרו תצלומי־מצב"
 
 #: src/Gtk/MainWindow.vala:1000 src/Gtk/MainWindow.vala:1002
 msgid "None"
@@ -1378,8 +1378,8 @@ msgid ""
 "Number of snapshots to keep.\n"
 "Older snapshots will be removed once this limit is exceeded."
 msgstr ""
-"מספר תמונות־החטף שישמרו.\n"
-"עם חריגה ממגבלה זו, תמונות־חטף ישנות יותר יוסרו."
+"כמות תצלומי־המצב לשמירה.\n"
+"תצלומי־מצב ותיקים יותר יימחקו עם החריגה ממגבלה זו."
 
 #: src/Gtk/ExcludeListSummaryWindow.vala:84 src/Gtk/SettingsWindow.vala:123
 #: src/Core/SnapshotRepo.vala:554 src/Utility/Gtk/CustomMessageDialog.vala:148
@@ -1401,7 +1401,7 @@ msgstr "קובצי יומן ישנים יותר, הוסרו"
 
 #: src/Gtk/MainWindow.vala:1001
 msgid "Oldest snapshot"
-msgstr "תמונות־חטף ישנות יותר"
+msgstr "תצלומי־מצב ישנים יותר"
 
 #: src/Gtk/SnapshotListBox.vala:298 src/Core/Tags.vala:43
 msgid "On demand (manual)"
@@ -1421,7 +1421,8 @@ msgstr "פתיחת תפריט"
 msgid ""
 "Option --snapshot-device should not be specified for creating snapshots in "
 "BTRFS mode"
-msgstr "אין לציין אפשרות --snapshot-device ליצירת תמונות במצב BTRFS"
+msgstr ""
+"אין לציין את האפשרות ‪--snapshot-device‬ לצורך יצירת תצלומי־מצב במצב BTRFS"
 
 #: src/AppGtk.vala:130 src/AppConsole.vala:364
 msgid "Options"
@@ -1465,7 +1466,7 @@ msgstr "השהיה"
 
 #: src/Gtk/MainWindow.vala:361
 msgid "Pause Snapshots"
-msgstr "להשהות תמונות־חטף"
+msgstr "השהיית תצלומי־מצב"
 
 #: src/Gtk/MainWindow.vala:370
 msgid "Pause Until Shutdown"
@@ -1523,7 +1524,7 @@ msgstr "נא לשמור את העבודה שבוצעה ולסגור את כל ה
 
 #: src/Gtk/MainWindow.vala:699
 msgid "Please select a snapshot to view the log!"
-msgstr "להצגת היומן, נא לבחור תמונת־חטף!"
+msgstr "נא לבחור תצלום־מצב להצגת היומן!"
 
 #: src/Gtk/RestoreDeviceBox.vala:498
 msgid "Please select the GRUB device"
@@ -1535,7 +1536,7 @@ msgstr "נא להמתין מספר דקות ולנסות שוב."
 
 #: src/Gtk/MainWindow.vala:756
 msgid "Please wait for snapshots to be deleted."
-msgstr "נא להמתין עד שתמונות־החטף ימחקו."
+msgstr "נא להמתין עדשתצלומי־המצב ימחקו."
 
 #: src/Gtk/EstimateBox.vala:64
 msgid "Please wait..."
@@ -1578,7 +1579,7 @@ msgstr "RSYNC"
 
 #: src/Gtk/SnapshotBackendBox.vala:193
 msgid "RSYNC Snapshots"
-msgstr "תמונת־חטף RSYNC"
+msgstr "תצלום־מצב RSYNC"
 
 #: src/Gtk/BootOptionsBox.vala:137
 msgid ""
@@ -1644,7 +1645,7 @@ msgstr "הוסרה מחיצה מעוגנת: '%s'"
 
 #: src/Core/Snapshot.vala:541
 msgid "Removed snapshot"
-msgstr "תמונת־חטף הוסרה"
+msgstr "תצלום־מצב הוסר"
 
 #: src/Core/Snapshot.vala:470
 msgid "Removing"
@@ -1652,13 +1653,13 @@ msgstr "מתבצעת הסרה"
 
 #: src/Core/Snapshot.vala:507
 msgid "Removing snapshot"
-msgstr "מתבצעת הסרת תמונת־חטף"
+msgstr "מתבצעת הסרת תצלום־מצב"
 
 #: src/Core/SnapshotRepo.vala:764 src/Core/SnapshotRepo.vala:783
 #: src/Core/SnapshotRepo.vala:801 src/Core/SnapshotRepo.vala:815
 #, c-format
 msgid "Removing snapshots"
-msgstr "מתבצעת הסרת תמונות־חטף"
+msgstr "מתבצעת הסרת תצלומי־מצב"
 
 #: src/Gtk/RestoreFinishBox.vala:71 src/Gtk/RestoreWindow.vala:125
 #: src/Gtk/MainWindow.vala:146 src/Gtk/RsyncLogBox.vala:377
@@ -1680,7 +1681,7 @@ msgstr "שחזור החרגות"
 
 #: src/Gtk/RestoreWindow.vala:69
 msgid "Restore Snapshot"
-msgstr "שחזור תמונת־חטף"
+msgstr "שחזור תצלום־מצב"
 
 #: src/Core/Main.vala:3094 src/Core/Main.vala:3136
 msgid "Restore completed"
@@ -1688,15 +1689,15 @@ msgstr "שחזור הסתיים"
 
 #: src/Gtk/MainWindow.vala:147
 msgid "Restore selected snapshot"
-msgstr "שחזור תמונת־חטף שנבחרה"
+msgstr "שחזור תצלום־מצב שנבחר"
 
 #: src/AppConsole.vala:377
 msgid "Restore snapshot"
-msgstr "שחזור תמונת־חטף"
+msgstr "שחזור תצלום־מצב"
 
 #: src/Gtk/RestoreFinishBox.vala:96
 msgid "Restored subvolumes will become active after system is restarted."
-msgstr "תת־כרך ששוחזר יהפוך לפעיל לאחר אתחול מערכת."
+msgstr "תת־כרך ששוחזר יהפוך לפעיל לאחר שתחול מערכת."
 
 #: src/Core/Subvolume.vala:271
 msgid "Restored system subvolume"
@@ -1704,7 +1705,7 @@ msgstr "תתי־כרך מערכת ששוחזרו"
 
 #: src/Gtk/RestoreBox.vala:77 src/Gtk/RestoreBox.vala:190
 msgid "Restoring Snapshot..."
-msgstr "שחזור תמונת־חטף מתבצע..."
+msgstr "שחזור תצלום־מצב מתבצע..."
 
 #: src/Gtk/FinishBox.vala:85
 msgid ""
@@ -1712,13 +1713,13 @@ msgid ""
 "currently in use will be preserved as a new snapshot. If required, this "
 "snapshot can be restored later to 'undo' the restore."
 msgstr ""
-"שחזור תמונת־חטף תחליף תתי-כרך במערכת, ותתי-כרך מערכת שכעת בשימוש  יישמרו "
-"כתמונת־חטף חדשה. במידת הצורך, ניתן יהיה לשחזר תמונת־חטף זו מאוחר יותר כדי "
-"'לבטל' את השחזור."
+"שחזור תצלום־מצב יחליף את תת־כרכי המערכת, ותת־כרכי המערכת הנמצאים כעת בשימוש "
+"יישמרו כתצלום־מצב חדש. בעת הצורך, ניתן יהיה לשחזר תצלום־מצב זה מאוחר יותר "
+"כדי 'לבטל' את השחזור."
 
 #: src/Core/Main.vala:3063
 msgid "Restoring snapshot..."
-msgstr "שחזור תמונת־חטף מתבצע..."
+msgstr "מתבצע שחזור תצלום־מצב..."
 
 #: src/Gtk/FinishBox.vala:88
 msgid ""
@@ -1728,10 +1729,10 @@ msgid ""
 "files will be backed up when snapshot is created, and replaced when snapshot "
 "is restored."
 msgstr ""
-"שחזור תמונות־חטף יחליפו רק קבצי מערכת והגדרות. קבצים ומחיצות במחיצות ה'בית' "
+"שחזור תצלומי־מצב יחליפו רק קבצי מערכת והגדרות. קבצים ומחיצות במחיצות ה'בית' "
 "של המשתמש, שאינם מוסתרים, לא יושפעו. ניתן לשנות התנהגות זו על ידי הוספת מסנן "
-"שיכלול קבצים אלה. הקבצים השיכללו, יגובו כאשר תמונת־החטף נוצרת, ויוחלפו בעת "
-"שחזור תמונת־מצב."
+"שיכלול קבצים אלה. הקבצים השיכללו, יגובו כאשר תצלום־מצב נוצר, ויוחלפו בעת "
+"שחזור תצלום־מצב."
 
 #: src/Gtk/BackupWindow.vala:204 src/Gtk/MainWindow.vala:365
 msgid "Resume"
@@ -1768,7 +1769,7 @@ msgid ""
 "Save snapshots to an external disk instead of the system disk to guard "
 "against drive failures."
 msgstr ""
-"שמירת תמונות־חטף לכונן חיצוני במקום לכונן המערכת, להתגוננות מפני כשלי כונן."
+"שמירת תצלומי־מצב לכונן חיצוני במקום לכונן המערכת, להתגוננות מפני כשלי כונן."
 
 #: src/Gtk/FinishBox.vala:97
 msgid ""
@@ -1777,9 +1778,9 @@ msgid ""
 "even install another Linux distribution and later roll-back the previous "
 "distribution by restoring a snapshot."
 msgstr ""
-"שמירת תמונות־חטף בכונן שאינו כונן מערכת מאפשרת לתבנת ולהתקין מחדש את מערכת "
-"ההפעלה בכונן המערכת מבלי לאבד תמונות־חטף שמאוחסנות בו. נתין גם להתקין הפצת "
-"לינוקס אחרת ובהמשך להסיג את ההפצה הקודמת על ידי שחזור תמונת־חטף."
+"שמירת תצלומי־מצב בכונן שאינו כונן מערכת מאפשרת לתבנת ולהתקין מחדש את מערכת "
+"ההפעלה בכונן המערכת מבלי לאבד תצלומי־מצב שמאוחסנים בו. נתין גם להתקין הפצת "
+"לינוקס אחרת ובהמשך להסיג את ההפצה הקודמת על ידי שחזור תצלום־מצב."
 
 #: src/Core/Main.vala:1575 src/Core/Main.vala:1722 src/Core/Main.vala:1724
 msgid "Saving to device"
@@ -1791,27 +1792,27 @@ msgstr "זמנן"
 
 #: src/Core/Main.vala:278
 msgid "Scheduled snapshot in progress..."
-msgstr "תמונת־חטף מתוזמנת ביצירה..."
+msgstr "מתבצעת יצירת תצלום־מצב מתוזמן..."
 
 #: src/Gtk/ScheduleBox.vala:283 src/Gtk/MainWindow.vala:1017
 #: src/Core/Main.vala:1312
 msgid "Scheduled snapshots are disabled"
-msgstr "תמונות־חטף מתוזמנות מושבתות"
+msgstr "תצלומי־מצב מתוזמנים מושבתים"
 
 #: src/Gtk/FinishBox.vala:78
 msgid "Scheduled snapshots are disabled. It's recommended to enable it."
-msgstr "תמונות־חטף מתוזמנות מושבתות. מומלץ לאפשר זאת."
+msgstr "תצלומי־מצב מתוזמנים מושבתים. מומלץ לאפשר זאת."
 
 #: src/Gtk/ScheduleBox.vala:276
 msgid "Scheduled snapshots are enabled"
-msgstr "תמונות־חטף מתוזמנות מאופשרות"
+msgstr "תצלומי־מצב מתוזמנים מאופשרים"
 
 #: src/Gtk/FinishBox.vala:75
 msgid ""
 "Scheduled snapshots are enabled. Snapshots will be created automatically for "
 "selected levels."
 msgstr ""
-"תמונות־חטף מתוזמנות מאופשרות. תמונות־חטף יווצרו באופן אוטומטי לרמות שנבחרו."
+"תצלומי־מצב מתוזמנים מאופשרים. תצלומי־מצב יווצרו באופן אוטומטי לרמות שנבחרו."
 
 #: src/AppConsole.vala:905
 #, c-format
@@ -1828,23 +1829,23 @@ msgstr "בחירת התקן GRUB"
 
 #: src/Gtk/MainWindow.vala:698
 msgid "Select Snapshot"
-msgstr "בחירת תמונת־חטף"
+msgstr "בחירת תצלום־מצב"
 
 #: src/Gtk/ScheduleBox.vala:57
 msgid "Select Snapshot Levels"
-msgstr "בחירת רמות תמונת־חטף"
+msgstr "בחירת רמות תצלום־מצב"
 
 #: src/Gtk/BackupDeviceBox.vala:56
 msgid "Select Snapshot Location"
-msgstr "בחירת מיקום תמונת־חטף"
+msgstr "בחירת מיקום תצלום־מצב"
 
 #: src/Gtk/SnapshotBackendBox.vala:62
 msgid "Select Snapshot Type"
-msgstr "בחירת סוג תמונת־חטף"
+msgstr "בחירת סוג תצלום־מצב"
 
 #: src/Gtk/DeleteWindow.vala:85
 msgid "Select Snapshots"
-msgstr "בחירת תמונת־חטף"
+msgstr "בחירת תצלום־מצב"
 
 #: src/Gtk/RestoreDeviceBox.vala:61
 msgid "Select Target Device"
@@ -1857,7 +1858,7 @@ msgstr "נא לבחור מחיצה בכונן זה"
 
 #: src/Gtk/MainWindow.vala:795
 msgid "Select a single snapshot to restore"
-msgstr "בחירת תמונת־חטף בודדת לשיחזור"
+msgstr "בחירת תצלום־מצב יחיד לשיחזור"
 
 #: src/Gtk/RestoreDeviceBox.vala:467
 msgid "Select another device for root file system (/)"
@@ -1869,7 +1870,7 @@ msgstr "נא לבחור בהתקן אחר או לפנות מקום נוסף בכ
 
 #: src/Gtk/MainWindow.vala:528 src/Gtk/MainWindow.vala:535
 msgid "Select another device to delete snapshots"
-msgstr "בחירת התקן אחר למחיקת תמונות־חטף"
+msgstr "בחירת התקן אחר למחיקת תצלום־מצב"
 
 #: src/Gtk/MainWindow.vala:462
 msgid "Select another device?"
@@ -1893,11 +1894,11 @@ msgstr "נא לבחור קובץ(ים)"
 
 #: src/AppConsole.vala:770
 msgid "Select snapshot"
-msgstr "נא לבחור תמונות־חטף"
+msgstr "בחירת תצלום־מצב"
 
 #: src/Gtk/DeleteWindow.vala:336
 msgid "Select snapshots to delete"
-msgstr "נא לבחור תמונות־חטף למחיקה"
+msgstr "בחירת תצלום־מצב למחיקה"
 
 #: src/Gtk/RestoreDeviceBox.vala:439
 msgid "Select the device for root file system (/)"
@@ -1909,7 +1910,7 @@ msgstr "נא לבחור כונן ממנו ישוחזרו קבצים."
 
 #: src/Gtk/ScheduleBox.vala:284
 msgid "Select the intervals for creating snapshots"
-msgstr "בחירת מרווח זמן ליצירת תמונות־חטף"
+msgstr "בחירת מרווח זמן ליצירת תצלום־מצב"
 
 #: src/Gtk/ExcludeBox.vala:283
 msgid "Select the items to be removed from the list"
@@ -1917,19 +1918,19 @@ msgstr "נא לבחור את הפריטים שיוסרו מהרשימה"
 
 #: src/Core/SnapshotRepo.vala:472
 msgid "Select the snapshot device"
-msgstr "נא לבחור את התקן תמונת־החטף"
+msgstr "בחירת התקן תצלום־מצב"
 
 #: src/Gtk/MainWindow.vala:788
 msgid "Select the snapshot to restore"
-msgstr "נא לבחור את תמונת־החטף לשחזור"
+msgstr "בחירת תצלום־מצב לשחזור"
 
 #: src/Gtk/DeleteWindow.vala:87
 msgid "Select the snapshots to be deleted"
-msgstr "נא לבחור את תמונות־החטף למחיקה"
+msgstr "בחירת תצלומי־מצב למחיקה"
 
 #: src/Gtk/MainWindow.vala:614
 msgid "Select the snapshots to mark for deletion"
-msgstr "נא לבחור את תמונות־החטף לסימון למחיקה"
+msgstr "בחירת תצלומי־מצב לסימון למחיקה"
 
 #: src/Gtk/RestoreDeviceBox.vala:79
 msgid "Select the target devices where system will be cloned."
@@ -1937,11 +1938,11 @@ msgstr "בחירת התקן יעד עליו תשוחזר המערכת."
 
 #: src/Core/Main.vala:3618
 msgid "Selected default snapshot device"
-msgstr "נא לבחור התקן תמונת־החטף ברירת מחדל"
+msgstr "בחירת התקן תצלום־מצב ברירת מחדל"
 
 #: src/Core/Main.vala:3569 src/Core/Main.vala:3573
 msgid "Selected default snapshot type"
-msgstr "נא לבחור סוג תמונת־החטף ברירת מחדל"
+msgstr "בחירת סוג תצלום־מצב ברירת מחדל"
 
 #: src/Gtk/BackupDeviceBox.vala:389
 msgid "Selected device does not have BTRFS partition"
@@ -1953,19 +1954,19 @@ msgstr "אין מחיצת לינוקס בהתקן שנבחר"
 
 #: src/Core/SnapshotRepo.vala:144
 msgid "Selected snapshot device"
-msgstr "נא לבחור התקן תמונת־חטף"
+msgstr "בחירת התקן תצלום־מצב"
 
 #: src/AppConsole.vala:706 src/Core/SnapshotRepo.vala:509
 msgid "Selected snapshot device is not a system disk"
-msgstr "התקן תמונת־חטף שנבחר אינו כונן מערכת"
+msgstr "התקן תצלום־מצב שנבחר אינו כונן מערכת"
 
 #: src/Core/Main.vala:2296
 msgid "Selected snapshot is marked for deletion"
-msgstr "תמונת־חטף שנבחרה, מסומנת למחיקה"
+msgstr "תצלום־מצב שנבחר סומן למחיקה"
 
 #: src/Gtk/MainWindow.vala:819
 msgid "Selected snapshot is marked for deletion and cannot be restored"
-msgstr "תמונת־החטף שנבחרה מסומנת למחיקה ולא ניתנת לשחזור"
+msgstr "תצלום־מצב שנבחר סומן למחיקה ולא ניתן לשחזור"
 
 #: src/Gtk/UsersBox.vala:234
 msgid ""
@@ -1985,7 +1986,7 @@ msgstr "קובץ יומן שיח"
 
 #: src/AppConsole.vala:373
 msgid "Set snapshot description"
-msgstr "הוספת תיאור לתמונת־חטף"
+msgstr "הגדרת תאור תצלום־מצב"
 
 #: src/Gtk/SettingsWindow.vala:56 src/Gtk/MainWindow.vala:342
 msgid "Settings"
@@ -2030,9 +2031,10 @@ msgid ""
 "(copy-on-write). Files in the snapshot continue to point to original data "
 "blocks."
 msgstr ""
-"תחילה, גודל תמונות־חטף BTRFS הוא אפס. ככול שקובצי מערכת משתנים בהדרגה עם "
-"הזמן, הנתונים נכתבים לגושי נתונים חדשים שתופסים מקום בכונן "
-"(העתקה־בעת־כתיבה). קבצים בתמונת־חטף ימשיכו להצביע על גושי נתונים מקוריים."
+"גודלם של תצלומי־מצב מסוג BTRFS הוא אפס בתחילה. ככל שקובצי המערכת משתנים "
+"בהדרגה עם הזמן, נתונים נכתבים לגושי נתונים חדשים שתופסים שטח בכונן (העתקה "
+"בעת כתיבה — Copy-on-Write). הקבצים שבתצלום־המצב ממשיכים להצביע אל גושי "
+"הנתונים המקוריים."
 
 #: src/AppConsole.vala:382
 msgid "Skip GRUB2 reinstall"
@@ -2042,7 +2044,7 @@ msgstr "דלוג על התקנה חוזרת של GRUB2"
 #: src/Core/SnapshotRepo.vala:630 src/Core/SnapshotRepo.vala:684
 #, c-format
 msgid "Snapshot"
-msgstr "תמונת־חטף"
+msgstr "תצלום־מצב"
 
 #: src/Gtk/MainWindow.vala:545
 #, c-format
@@ -2050,92 +2052,91 @@ msgid ""
 "Snapshot '%s' is being used by the system and cannot be deleted. Restart the "
 "system to activate the restored snapshot."
 msgstr ""
-"תמונת־חטף '%s' נמצאת בשימוש על ידי המערכת ולא ניתן למחוק אותה. נא לאתחל את "
-"המערכת כדי להפעיל את תמונת־חטף ששוחזרה."
+"תצלום־המצב '%s' נמצא בשימוש המערכת ולא ניתן למחוק אותו. יש לשתחל את המערכת "
+"כדי להפעיל את תצלום־המצב המשוחזר."
 
 #: src/Gtk/BackupFinishBox.vala:60
 msgid "Snapshot Created"
-msgstr "תמונת־חטף נוצרה"
+msgstr "תצלום־מצב נוצר"
 
 #: src/Gtk/SnapshotListBox.vala:297
 #, c-format
 msgid "Snapshot Levels"
-msgstr "רמות תמונת־חטף"
+msgstr "רמת תצלום־מצב"
 
 #: src/Gtk/MainWindow.vala:755
 msgid "Snapshot deletion in progress..."
-msgstr "מחיקת תמונת־חטף מתבצעת..."
+msgstr "מתבצעת מחיקת תצלום־מצב..."
 
 #: src/Core/SnapshotRepo.vala:442
 #, c-format
 msgid "Snapshot device"
-msgstr "התקן תמונת־חטף"
+msgstr "התקן תצלום־מצב"
 
 #: src/AppConsole.vala:680 src/Core/SnapshotRepo.vala:478
 msgid "Snapshot device not available"
-msgstr "התקן תמונת־חטף לא זמין"
+msgstr "התקן תצלום־מצב לא זמין"
 
 #: src/AppConsole.vala:676 src/Core/SnapshotRepo.vala:471
 msgid "Snapshot device not selected"
-msgstr "לא נבחר התקן תמונת־חטף"
+msgstr "לא נבחר התקן תצלום־מצב"
 
 #: src/Core/SnapshotRepo.vala:446
 #, c-format
 msgid "Snapshot location"
-msgstr "מיקום תמונת־חטף"
+msgstr "מיקום תצלום־מצב"
 
 #: src/Core/Main.vala:1448
 msgid "Snapshot saved successfully"
-msgstr "תמונת־חטף נשמרה בהצלחה"
+msgstr "תצלום־מצב נשמר בהצלחה"
 
 #: src/Core/Main.vala:2291
 msgid "Snapshot to restore not specified!"
-msgstr "לא צוינה תמונת־חטף לשחזור!"
+msgstr "לא צויין תצלום־מצב לשחזור!"
 
 #: src/Core/Main.vala:3151
 msgid "Snapshot will become active after system is rebooted."
-msgstr "תמונת־חטף תהפוך לפעילה לאחר אתחול מערכת מחדש."
+msgstr "תצלום־מצב יהיה פעיל לאחר שתחול מערכת."
 
 #: src/Gtk/DeleteFinishBox.vala:60
 msgid "Snapshot(s) Deleted"
-msgstr "תמונות־חטף נמחקו"
+msgstr "תצלומי־מצב נמחקו"
 
 #: src/Gtk/DeleteWindow.vala:89 src/Gtk/MainWindow.vala:283
 msgid "Snapshots"
-msgstr "תמונות־חטף"
+msgstr "תצלום־מצב"
 
 #: src/Gtk/SnapshotBackendBox.vala:178
 msgid ""
 "Snapshots are created and restored instantly. Snapshot creation is an atomic "
 "transaction at the file system level."
 msgstr ""
-"תמונות־חטף מצב נוצרות ומשוחזרות באופן מיידי. יצירת תמונת־חטף היא פעולה עקבית "
-"(אטומית) ברמת מערכת הקבצים."
+"תצלומי־מצב נוצרים ומשוחזרים באופן מיידי. יצירת תצלום־מצב היא פעולה אטומית "
+"ברמת מערכת הקבצים."
 
 #: src/Gtk/SnapshotBackendBox.vala:195
 msgid ""
 "Snapshots are created by creating copies of system files using rsync, and "
 "hard-linking unchanged files from previous snapshot."
 msgstr ""
-"אופן יצירת תמונות־חטף היא על ידי יצירת עותקים של קבצי מערכת באמצעות rsync, "
-"וקישור קשיח של קבצים ללא שינוי מאז תמונות־חטף קודמת."
+"תצלומי־מצב נוצרים באמצעות יצירת עותקים של קובצי המערכת בעזרת rsync, וקישור "
+"קשיח של קבצים שלא השתנו מתצלום־המצב הקודם."
 
 #: src/Gtk/SnapshotBackendBox.vala:176
 msgid ""
 "Snapshots are created using the built-in features of the BTRFS file system."
-msgstr "תמונות־חטף נוצרות באמצעות התכונות המובנות של מערכת הקבצים BTRFS."
+msgstr "תצלומי־מצב נוצרים באמצעות התכונות המובנות של מערכת הקבצים BTRFS."
 
 #: src/Gtk/ScheduleBox.vala:127
 #, c-format
 msgid "Snapshots are not scheduled at fixed times."
-msgstr "תמונות־חטף לא תוזמנו בזמנים קבועים."
+msgstr "תצלומי־מצב לא תוזמנו בזמנים קבועים."
 
 #: src/Gtk/SnapshotBackendBox.vala:182
 msgid ""
 "Snapshots are perfect, byte-for-byte copies of the system. Nothing is "
 "excluded."
-msgstr ""
-"תמונות־חטף הן עותקים מושלמים, בתים-עבור-בתים של המערכת. כלום לא מוחרג."
+msgstr "תצלומי־מצב הם עותקים מושלמים של המערכת, בית אחר בית. דבר אינו מוחרג."
 
 #: src/Gtk/SnapshotBackendBox.vala:180
 msgid ""
@@ -2143,9 +2144,9 @@ msgid ""
 "copied, deleted or overwritten, there is no risk of data loss. The existing "
 "system is preserved as a new snapshot after restore."
 msgstr ""
-"תמונות־חטף משוחזרות על ידי החלפת תתי־כרך במערכת. מכיוון שקבצים לעולם אינם "
-"מועתקים, נמחקים או נרמסים, אין סיכון לאובדן נתונים. המערכת הקיימת משתמרת "
-"כתמונות־חטף חדשה לאחר השחזור."
+"תצלומי־מצב משוחזרים באמצעות החלפת תת־כרכי המערכת. מאחר שקבצים לעולם אינם "
+"מועתקים, נמחקים או נדרסים, אין כל סיכון לאובדן נתונים. המערכת הקיימת נשמרת "
+"כתצלום־מצב חדש לאחר השחזור."
 
 #: src/Gtk/SnapshotBackendBox.vala:184
 msgid ""
@@ -2153,26 +2154,26 @@ msgid ""
 "disk). Storage on other disks is not supported. If system disk fails then "
 "snapshots stored on it will be lost along with the system."
 msgstr ""
-"תמונות־חטף נשמרות על גבי אותו כונן ממנו הן נוצרות (כונן מערכת). אחסון "
-"בכוננים אחרים לא נתמך. במידה שכונן המערכת כושל, תמונות־החטף שאוכסנו בו, "
-"יאבדו יחד עם המערכת."
+"תצלומי־מצב נשמרים באותו כונן שממנו הם נוצרים (כונן המערכת). אחסון בכוננים "
+"אחרים אינו נתמך. אם כונן המערכת ייכשל, תצלומי־המצב השמורים בו יאבדו יחד עם "
+"המערכת."
 
 #: src/Gtk/BackupDeviceBox.vala:108
 msgid ""
 "Snapshots are saved to /timeshift on selected partition. Other locations are "
 "not supported."
 msgstr ""
-"תמונות־חטף נשמרות ל־timeshift/ במחיצה שנבחרה . מקומים אחרים לא נתמכים."
+"תצלומי־מצב נשמרים ל־timeshift/ במחיצה שנבחרה . מקומים אחרים לא נתמכים."
 
 #: src/Gtk/BackupDeviceBox.vala:100
 msgid ""
 "Snapshots are saved to /timeshift-btrfs on selected partition. Other "
 "locations are not supported."
-msgstr "תמונות־חטף נשמרות ל־timeshift-btrfs/. מקומים אחרים לא נתמכים."
+msgstr "תצלומי־מצב נשמרים ל־timeshift-btrfs/. מקומים אחרים לא נתמכים."
 
 #: src/Gtk/MainWindow.vala:962
 msgid "Snapshots available for restore"
-msgstr "תמונות־חטף זמינות לשיחזור"
+msgstr "תצלומי־מצב זמינים לשיחזור"
 
 #: src/Gtk/SnapshotBackendBox.vala:199
 msgid ""
@@ -2180,29 +2181,29 @@ msgid ""
 "Saving snapshots to non-system or external disk allows the system to be "
 "restored even if system disk is damaged or re-formatted."
 msgstr ""
-"ניתן לשמור תמונות־חטף בכל כונן שתובנת עם מערכת קובצי לינוקס. שמירת "
-"תמונות־חטף בכונן שאינו כונן מערכת, או, כונן חיצוני, יאפשרו לשחזר את המערכת "
-"גם אם כונן המערכת פגום או תובנת מחדש."
+"ניתן לשמור תצלומי־מצב בכל כונן שמתוסדר במערכת קבצים של לינוקס. שמירת "
+"תצלומי־מצב בכונן חיצוני או בכונן שאינו כונן המערכת מאפשרת לשחזר את המערכת גם "
+"אם כונן המערכת ניזוק או תסדור מחדש."
 
 #: src/AppConsole.vala:292
 msgid "Snapshots cannot be created in Live CD mode"
-msgstr "לא ניתן לייצר תמונות־חטף במצב תקליטור 'חי' (Live CD)"
+msgstr "לא ניתן לייצר תצלום־מצב במצב תקליטור 'חי' (Live CD)"
 
 #: src/Gtk/MainWindow.vala:1009
 msgid "Snapshots will be created at selected intervals"
-msgstr "תמונות־חטף יווצרו במרווחי־זמן שנבחרו"
+msgstr "תצלומי־מצב יווצרו במרווחי־זמן שנבחרו"
 
 #: src/Gtk/ScheduleBox.vala:277
 msgid ""
 "Snapshots will be created at selected intervals if snapshot disk has enough "
 "space (> 1 GB)"
 msgstr ""
-"תמונות־חטף יווצרו במרווחי־זמן שנבחרו ככל שהמקום הפנוי בכונן תמונת־החטף מספק "
+"תצלומי־מצב יווצרו במרווחי־זמן שנבחרו ככל שהמקום הפנוי בכונן תצלום־מצב מספק "
 "(> 1 ג'\"ב)"
 
 #: src/Gtk/SnapshotListBox.vala:291
 msgid "Snapshots with comments are not auto-deleted"
-msgstr "תמונות־חטף עם הערות לא נמחקות באופן אוטומטי"
+msgstr "תצלומי־מצב עם הערות לא נמחק באופן אוטומטי"
 
 #: src/AppConsole.vala:389
 msgid "Specify backup device (default: config)"
@@ -2214,7 +2215,7 @@ msgstr "נא לציין התקן להתקנת מנהל אתחול GRUB2"
 
 #: src/AppConsole.vala:379
 msgid "Specify snapshot to restore"
-msgstr "נא לציין תמונת־חטף לשחזור"
+msgstr "ציון תצלום־מצב לשחזור"
 
 #: src/AppConsole.vala:380
 msgid "Specify target device"
@@ -2284,7 +2285,7 @@ msgstr "עזר שחזור מערכת"
 
 #: src/Gtk/FinishBox.vala:82
 msgid "System can be rolled-back to a previous date by restoring a snapshot."
-msgstr "ניתן לגלול את המערכת לתאריך קודם על ידי שחזור תמונת־חטף."
+msgstr "ניתן להסיג את המערכת לאחור לתאריך קודם על ידי שחזור תצלום־מצב."
 
 #: src/Core/Main.vala:2514
 msgid "System will reboot after files are restored"
@@ -2296,7 +2297,7 @@ msgstr "לאחר שחזור קבצים, המערכת תאתחל."
 
 #: src/Core/Main.vala:1384 src/Core/Main.vala:1458
 msgid "Tagged snapshot"
-msgstr "תמונת־חטף מתוייגת"
+msgstr "תיוג תצלום־מצב"
 
 #: src/Gtk/SnapshotListBox.vala:150 src/AppConsole.vala:441
 msgid "Tags"
@@ -2334,7 +2335,7 @@ msgstr "במחיצת היעד קיים תת־כרך שאינו נתמך."
 #: src/Gtk/BackupDeviceBox.vala:516
 #, c-format
 msgid "There are no snapshots on this device"
-msgstr "אין תמונות־חטף בהתקן זה"
+msgstr "אין תצלומי־מצב בהקן זה"
 
 #: src/Utility/Device.vala:1416
 msgid "This device is not encrypted"
@@ -2496,11 +2497,11 @@ msgstr "שבועי"
 
 #: src/Core/Main.vala:1270
 msgid "Weekly snapshot failed!"
-msgstr "תמונת־חטף שבועית כשלה!"
+msgstr "תצלום־מצב שבועי כשל!"
 
 #: src/Core/Main.vala:1251
 msgid "Weekly snapshots are enabled"
-msgstr "תמונות־חטף שבועיות אופשרו"
+msgstr "תצלומי־מצב שבועיים מאופשרים"
 
 #: src/Gtk/DeleteFinishBox.vala:63 src/Gtk/BackupFinishBox.vala:63
 msgid "With Errors"
@@ -2520,9 +2521,9 @@ msgid ""
 "system will be visible as a new snapshot. This snapshot can be restored "
 "later if required, to 'undo' the restore."
 msgstr ""
-"ניתן להמשיך לעבוד עם המערכת הנוכחית. לאחר אתחול, המערכת הנוכחית תהיה גלויה "
-"כתמונת־חטף חדשה. לביטוף השחזור במידת הצורך, ניתן יהיה מאוחר יותר לשחזר "
-"תמונת־חטף זו."
+"ניתן להמשיך לעבוד במערכת הנוכחית. לאחר השתחול, המערכת הנוכחית תוצג "
+"כתצלום־מצב חדש. ניתן יהיה לשחזר תצלום־מצב זה מאוחר יותר בעת הצורך, כדי "
+"'לבטל' את השחזור."
 
 #: src/AppConsole.vala:1063
 #, c-format

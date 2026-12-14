@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2026-11-13 12:19+0000\n"
-"PO-Revision-Date: 2025-12-11 12:31+0000\n"
-"Last-Translator: Tobias Bannert <tobannert@gmail.com>\n"
+"PO-Revision-Date: 2026-12-11 14:23+0000\n"
+"Last-Translator: Jochen S. <Unknown>\n"
 "Language-Team: German <de@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-11-24 11:59+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:48+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
 #: src/AppConsole.vala:630
 #, c-format
@@ -116,7 +116,7 @@ msgstr "Dateien hinzufügen"
 
 #: src/AppConsole.vala:374
 msgid "Add tags to snapshot (default: O)"
-msgstr "Schlagwörter zum Schnappschuss hinzufügen (Vorgabe: O)"
+msgstr "Schlagwörter zu Schnappschuss hinzufügen (Vorgabe: O)"
 
 #: src/Utility/CronTab.vala:312
 msgid "Added cron task"
@@ -143,8 +143,8 @@ msgid ""
 "snapshot if available."
 msgstr ""
 "Alle Dateien werden beim Erstellen des ersten Schnappschusses kopiert. "
-"Nachfolgende Schnappschüsse sind schrittweise zunehmend. Unveränderte "
-"Dateien werden aus dem vorherigen Schnappschuss, falls verfügbar, direkt "
+"Nachfolgende Schnappschüsse wachsen schrittweise. Unveränderte Dateien, die "
+"im vorherigen Schnappschuss bereits vorhanden sind, werden mit diesem "
 "verknüpft."
 
 #: src/Gtk/RestoreDeviceBox.vala:486
@@ -276,8 +276,8 @@ msgstr "Systemstartschnappschuss ist fehlgeschlagen!"
 msgid ""
 "Boot snapshots are created with a delay of 10 minutes after system startup."
 msgstr ""
-"Startschnappschüsse werden mit einer Verzögerung von 10 Minuten nach dem "
-"Systemstart erstellt."
+"Systemstartschnappschüsse werden mit einer Verzögerung von 10 Minuten nach "
+"dem Systemstart erstellt."
 
 #: src/Core/Main.vala:1158
 msgid "Boot snapshots are enabled"
@@ -301,7 +301,7 @@ msgstr "Dateien auswählen"
 
 #: src/Gtk/MainWindow.vala:167
 msgid "Browse selected snapshot"
-msgstr "Ausgewählten Schnappschuss auswählen"
+msgstr "Ausgewählten Schnappschuss anzeigen"
 
 #: src/Core/Main.vala:2776
 msgid "Building file list..."
@@ -696,7 +696,8 @@ msgstr "Oben angezeigten Geräte haben Linux-Dateisysteme."
 
 #: src/Gtk/RestoreDeviceBox.vala:84
 msgid "Devices from which snapshot was created are pre-selected."
-msgstr "Geräte von denen der Schnappschuss erstellt wurde sind ausgewählt."
+msgstr ""
+"Geräte von denen der Schnappschuss erstellt wurde sind vorausgewählt."
 
 #: src/AppConsole.vala:335
 msgid "Devices with Linux file systems"
@@ -1143,7 +1144,7 @@ msgid ""
 "etc. If un-checked, previous configuration files will be restored from "
 "snapshot."
 msgstr ""
-"Konfigurationsdateien für Bittorrent-Programme behalten – z.B. Deluge, "
+"Konfigurationsdateien für Bittorrent-Programme behalten – z. B. Deluge, "
 "Transmission und andere. Wenn nicht ausgewählt, werden die vorherigen "
 "Konfigurationsdateien aus dem Schnappschuss wiederhergestellt."
 
@@ -1507,27 +1508,27 @@ msgstr "Anhalten"
 
 #: src/Gtk/MainWindow.vala:361
 msgid "Pause Snapshots"
-msgstr ""
+msgstr "Schnappschüsse anhalten"
 
 #: src/Gtk/MainWindow.vala:370
 msgid "Pause Until Shutdown"
-msgstr ""
+msgstr "Bis Neustart anhalten"
 
 #: src/Gtk/MainWindow.vala:386
 msgid "Pause for 12h"
-msgstr ""
+msgstr "12 Stunden anhalten"
 
 #: src/Gtk/MainWindow.vala:374
 msgid "Pause for 30min"
-msgstr ""
+msgstr "30 Minuten anhalten"
 
 #: src/Gtk/MainWindow.vala:378
 msgid "Pause for 4h"
-msgstr ""
+msgstr "4 Stunden anhalten"
 
 #: src/Gtk/MainWindow.vala:382
 msgid "Pause for 8h"
-msgstr ""
+msgstr "8 Stunden anhalten"
 
 #: src/Gtk/BackupBox.vala:137 src/Gtk/BackupBox.vala:278
 msgid "Paused"
@@ -1833,12 +1834,12 @@ msgid ""
 "even install another Linux distribution and later roll-back the previous "
 "distribution by restoring a snapshot."
 msgstr ""
-"Das Speichern von Schnappschüssen auf keiner Systemfestplatte ermöglicht es "
-"Ihnen, das Betriebssystem auf der Systemfestplatte zu formatieren und erneut "
-"zu installieren, ohne die darin gespeicherten Schnappschüsse zu verlieren. "
-"Sie können sogar eine andere Linux-Distribution installieren und später auf "
-"die vorherige Distribution zurücksetzen, indem Sie einen Schnappschuss "
-"wiederherstellen."
+"Das Speichern von Schnappschüssen auf einer anderen als der Systemfestplatte "
+"ermöglicht es Ihnen, das Betriebssystem auf der Systemfestplatte zu "
+"formatieren und erneut zu installieren, ohne die darin gespeicherten "
+"Schnappschüsse zu verlieren. Sie können sogar eine andere Linux-Distribution "
+"installieren und später auf die vorherige Distribution zurücksetzen, indem "
+"Sie einen Schnappschuss wiederherstellen."
 
 #: src/Core/Main.vala:1575 src/Core/Main.vala:1722 src/Core/Main.vala:1724
 msgid "Saving to device"
@@ -1931,7 +1932,7 @@ msgstr "Bitte anderes Gerät auswählen oder etwas Speicherplatz freigeben"
 
 #: src/Gtk/MainWindow.vala:528 src/Gtk/MainWindow.vala:535
 msgid "Select another device to delete snapshots"
-msgstr ""
+msgstr "Wählen Sie ein anderes Gerät aus, um Schnappschüsse zu löschen"
 
 #: src/Gtk/MainWindow.vala:462
 msgid "Select another device?"
@@ -2187,9 +2188,9 @@ msgid ""
 "Snapshots are created by creating copies of system files using rsync, and "
 "hard-linking unchanged files from previous snapshot."
 msgstr ""
-"Schnappschüsse werden erstellt, indem Sie Kopien von Systemdateien mit rsync "
-"erstellen und unveränderte Dateien aus früheren Schnappschüssen hart "
-"verknüpfen."
+"Schnappschüsse werden erstellt, indem mit rsync Kopien von Systemdateien "
+"erstellt und unveränderte Dateien aus dem vorherigen Schnappschuss hart "
+"verknüpft werden."
 
 #: src/Gtk/SnapshotBackendBox.vala:176
 msgid ""
@@ -2219,8 +2220,8 @@ msgid ""
 msgstr ""
 "Schnappschüsse werden durch Ersetzen von Systemunterlaufwerken "
 "wiederhergestellt. Da Dateien nie kopiert, gelöscht oder überschrieben "
-"werden, besteht kein Datenverlust. Das bestehende System wird nach der "
-"Wiederherstellung als neuer Schnappschuss beibehalten."
+"werden, besteht kein Risiko für Datenverlust. Das bestehende System wird "
+"nach der Wiederherstellung als neuer Schnappschuss beibehalten."
 
 #: src/Gtk/SnapshotBackendBox.vala:184
 msgid ""
@@ -2283,7 +2284,7 @@ msgstr ""
 
 #: src/Gtk/SnapshotListBox.vala:291
 msgid "Snapshots with comments are not auto-deleted"
-msgstr ""
+msgstr "Schnappschüsse mit Kommentar werden nicht automatisch gelöscht"
 
 #: src/AppConsole.vala:389
 msgid "Specify backup device (default: config)"
@@ -2366,8 +2367,8 @@ msgstr "Systemwiederherstellungsprogramm"
 #: src/Gtk/FinishBox.vala:82
 msgid "System can be rolled-back to a previous date by restoring a snapshot."
 msgstr ""
-"Das System kann auf ein früheres Datum durch ein Schnappschuss "
-"wiederhergestellt werden."
+"Durch Wiederherstellen eines Schnappschusses kann das System auf den Stand "
+"eines früheren Zeitpunkts zurückgesetzt werden."
 
 #: src/Core/Main.vala:2514
 msgid "System will reboot after files are restored"
@@ -2588,7 +2589,7 @@ msgstr "Wöchentlich"
 
 #: src/Core/Main.vala:1270
 msgid "Weekly snapshot failed!"
-msgstr "Wöchentlischer Schnappschuss ist fehlgeschlagen"
+msgstr "Wöchentlischer Schnappschuss ist fehlgeschlagen!"
 
 #: src/Core/Main.vala:1251
 msgid "Weekly snapshots are enabled"
