@@ -34,11 +34,11 @@ public class SnapshotRepo : GLib.Object{
 	public Device device = null;
 	public Device device_home = null; // used for btrfs mode only
 	public string mount_path = "";
-	public Gee.HashMap<string,string> mount_paths;
+	public Gee.HashMap<string,string> mount_paths = new Gee.HashMap<string,string>();
 	public bool btrfs_mode = false;
 
-	public Gee.ArrayList<Snapshot?> snapshots;
-	public Gee.ArrayList<Snapshot?> invalid_snapshots;
+	public Gee.ArrayList<Snapshot?> snapshots = new Gee.ArrayList<Snapshot?>();
+	public Gee.ArrayList<Snapshot?> invalid_snapshots = new Gee.ArrayList<Snapshot?>();
 
 	public string status_message = "";
 	public string status_details = "";
@@ -58,10 +58,6 @@ public class SnapshotRepo : GLib.Object{
 		this.mount_path = path;
 		this.parent_window = parent_win;
 		this.btrfs_mode = _btrfs_mode;
-		
-		snapshots = new Gee.ArrayList<Snapshot>();
-		invalid_snapshots = new Gee.ArrayList<Snapshot>();
-		mount_paths = new Gee.HashMap<string,string>();
 		
 		//log_debug("Selected snapshot repo path: %s".printf(path));
 		
@@ -87,10 +83,6 @@ public class SnapshotRepo : GLib.Object{
 		this.parent_window = parent_win;
 		this.btrfs_mode = btrfs_repo;
 		
-		snapshots = new Gee.ArrayList<Snapshot>();
-		invalid_snapshots = new Gee.ArrayList<Snapshot>();
-		mount_paths = new Gee.HashMap<string,string>();
-		
 		init_from_device();
 	}
 
@@ -109,10 +101,6 @@ public class SnapshotRepo : GLib.Object{
 		this.parent_window = parent_win;
 		this.btrfs_mode = btrfs_repo;
 		
-		snapshots = new Gee.ArrayList<Snapshot>();
-		invalid_snapshots = new Gee.ArrayList<Snapshot>();
-		mount_paths = new Gee.HashMap<string,string>();
-
 		init_from_device();
 
 		log_debug("SnapshotRepo: from_uuid(): exit");
@@ -123,10 +111,6 @@ public class SnapshotRepo : GLib.Object{
 		log_debug("SnapshotRepo: from_null()");
 		log_debug("device not set");
 		
-		snapshots = new Gee.ArrayList<Snapshot>();
-		invalid_snapshots = new Gee.ArrayList<Snapshot>();
-		mount_paths = new Gee.HashMap<string,string>();
-
 		log_debug("SnapshotRepo: from_null(): exit");
 	}
 
