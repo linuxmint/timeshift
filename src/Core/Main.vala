@@ -2620,7 +2620,7 @@ public class Main : GLib.Object{
 				sh += "%s dracut -f -v \n".printf(chroot);
 			}
 			else if (target_distro.dist_type == "arch"){
-				sh += "%s mkinitcpio -p /etc/mkinitcpio.d/*.preset\n".printf(chroot);
+				sh += "%s mkinitcpio -P\n".printf(chroot);
 			}
 			else{
 				sh += "%s update-initramfs -u -k all \n".printf(chroot);
