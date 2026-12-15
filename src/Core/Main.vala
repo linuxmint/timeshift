@@ -4448,10 +4448,15 @@ public class Main : GLib.Object{
 		if (!dir_exists("/run/timeshift")){ return; }
 		
 		var dirlist = dir_list_names("/run/timeshift");
+		if (dirlist.size == 0){ return; }
+
+		string? mtab = file_read("/proc/mounts");
+		string[] mtab_lines = (mtab != null) ? mtab.split("\n") : new string[0];
 		
 		foreach(var dname in dirlist){
 			
 			int pid = int.parse(dname);
+			if ((pid <= 0) || (dname != pid.to_string())){ continue; }
 
 			if (pid != Posix.getpid()){ // if some other process
 				
@@ -4465,6 +4470,7 @@ public class Main : GLib.Object{
 			// -----------------------------------------------
 			
 			string mdir = "/run/timeshift/%s".printf(dname);
+			if (!dir_exists(mdir)){ continue; }
 			
 			var dirlist2 = dir_list_names(mdir);
 			
@@ -4472,46 +4478,48 @@ public class Main : GLib.Object{
 				
 				string mdir2 = "/run/timeshift/%s/%s".printf(dname, dname2);
 				
-				// check if a device is mounted here
-				
-				foreach (var dev in Device.get_filesystems()){
-					
-					foreach (var mnt in dev.mount_points){
-						
-						if (mnt.mount_point == mdir2){
-							
-							log_debug("\nFound stale mount for device '%s' at path '%s'".printf(dev.device, mdir2));
-			
-							string cmd = "umount '%s'".printf(escape_single_quote(mdir2));
-							int retval = exec_sync(cmd);
-
-							if (retval != 0){
-								log_debug("E: Failed to unmount");
-								log_debug("Ret=%d".printf(retval));
-								//ignore
-							}
-							else{
-								log_debug("Unmounted successfully");
-							}
-
-							// delete directory
-							if(!dir_empty_delete(mdir2)) {
-								log_debug("E: Failed to delete %s".printf(mdir2));
-							}
-						}
+				// unmount any stale mounts at or under mdir2 (deepest first)
+				var mounts = new Gee.ArrayList<string>();
+				foreach (string line in mtab_lines){
+					string[] cols = line.strip().split(" ");
+					if (cols.length < 2){ continue; }
+					string mp = cols[1].replace("""\040""", " ");
+					if ((mp == mdir2) || mp.has_prefix(mdir2 + "/")){
+						mounts.add(mp);
 					}
+				}
+
+				CompareDataFunc<string> reverse_cmp = (a, b) => {
+					return strcmp(b, a);
+				};
+				mounts.sort((owned) reverse_cmp);
+
+				bool unmounted = true;
+				foreach (string mp in mounts){
+					log_debug("Found stale mount at path '%s'".printf(mp));
+
+					string cmd = "umount '%s'".printf(escape_single_quote(mp));
+					int retval = exec_sync(cmd);
+
+					if (retval != 0){
+						unmounted = false;
+						log_debug("E: Failed to unmount");
+						log_debug("Ret=%d".printf(retval));
+					}
+					else{
+						log_debug("Unmounted successfully");
+					}
+				}
+
+				// delete empty mount point directory
+				if (unmounted && !dir_empty_delete(mdir2)){
+					log_debug("E: Failed to delete %s".printf(mdir2));
 				}
 			}
 			
 			if (dir_exists(mdir)){
-
-				string cmd3 = "rmdir '%s'".printf(escape_single_quote(mdir));
-				int retval3 = exec_sync(cmd3);
-				
-				if (retval3 != 0){
-					log_error("Failed to remove directory");
-					log_msg("Ret=%d".printf(retval3));
-					//ignore
+				if (!dir_empty_delete(mdir)){
+					log_error("Failed to remove directory: %s".printf(mdir));
 				}
 			}
 		}
