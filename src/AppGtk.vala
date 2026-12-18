@@ -76,6 +76,8 @@ public class AppGtk : GLib.Object {
 
 		check_if_admin();
 
+		apply_user_appearance();
+
 		App = new Main(args, true);
 		parse_arguments(args);
 		App.initialize();
@@ -84,6 +86,48 @@ public class AppGtk : GLib.Object {
 		App.exit_app();
 
 		return 0;
+	}
+
+	// on Wayland there is no XSETTINGS, so as root GTK would use root's theme, icons and fonts instead of the user's
+	private static void apply_user_appearance() {
+
+		if (Gdk.Display.get_default().get_type().name() != "GdkWaylandDisplay") {
+			return;
+		}
+
+		int uid = get_user_id();
+		string? user = (uid > 0) ? get_username_from_uid(uid) : null;
+		if (user == null) {
+			return;
+		}
+
+		string std_out;
+		string cmd = "runuser -u %s -- env XDG_RUNTIME_DIR=/run/user/%d gsettings list-recursively org.gnome.desktop.interface".printf(user, uid);
+		if (exec_sync(cmd, out std_out, null) != 0) {
+			return;
+		}
+
+		var settings = Gtk.Settings.get_default();
+
+		// lines look like: org.gnome.desktop.interface font-name 'Noto Sans 12'
+		foreach (string line in std_out.split("\n")) {
+			string[] parts = line.split(" ", 3);
+			if (parts.length != 3) {
+				continue;
+			}
+			try {
+				Variant v = Variant.parse(null, parts[2]);
+				switch (parts[1]) {
+					case "gtk-theme": settings.gtk_theme_name = v.get_string(); break;
+					case "icon-theme": settings.gtk_icon_theme_name = v.get_string(); break;
+					case "cursor-theme": settings.gtk_cursor_theme_name = v.get_string(); break;
+					case "cursor-size": settings.gtk_cursor_theme_size = v.get_int32(); break;
+					case "font-name": settings.gtk_font_name = v.get_string(); break;
+					case "color-scheme": settings.gtk_application_prefer_dark_theme = (v.get_string() == "prefer-dark"); break;
+				}
+			}
+			catch (VariantParseError e) {}
+		}
 	}
 
 	private static void set_locale() {
