@@ -171,14 +171,7 @@ namespace TeeJee.FileSystem{
 			dir_create(file_parent(file_path));
 			
 			var file = File.new_for_path (file_path);
-			if (file.query_exists ()) {
-				file.delete ();
-			}
-
-			var file_stream = file.create (FileCreateFlags.NONE);
-			var data_stream = new DataOutputStream (file_stream);
-			data_stream.put_string (contents);
-			data_stream.close();
+			file.replace_contents (contents.data, null, false, FileCreateFlags.REPLACE_DESTINATION, null);
 			return true;
 		}
 		catch (Error e) {

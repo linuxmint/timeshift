@@ -44,7 +44,7 @@ public abstract class AsyncTask : GLib.Object{
 	private int input_fd = -1;
 	private int output_fd = -1;
 	private int error_fd = -1;
-	private bool finish_called = false;
+	private int finish_called = 0;
 
 	protected string script_file = "";
 	protected string working_dir = "";
@@ -119,7 +119,7 @@ public abstract class AsyncTask : GLib.Object{
 		status = AppStatus.RUNNING;
 		
 		bool has_started = true;
-		finish_called = false;
+		GLib.AtomicInt.set (ref finish_called, 0);
 
 		prg_count = 0;
 
@@ -294,8 +294,7 @@ public abstract class AsyncTask : GLib.Object{
 	
 	private void finish(){
 		
-		if (finish_called) { return; }
-		finish_called = true;
+		if (!GLib.AtomicInt.compare_and_exchange (ref finish_called, 0, 1)) { return; }
 		
 		log_debug("AsyncTask: finish(): enter");
 		
