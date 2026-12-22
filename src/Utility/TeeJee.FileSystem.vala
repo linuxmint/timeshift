@@ -170,8 +170,7 @@ namespace TeeJee.FileSystem{
 
 			dir_create(file_parent(file_path));
 			
-			var file = File.new_for_path (file_path);
-			file.replace_contents (contents.data, null, false, FileCreateFlags.REPLACE_DESTINATION, null);
+			FileUtils.set_contents (file_path, contents, contents.length);
 			return true;
 		}
 		catch (Error e) {
