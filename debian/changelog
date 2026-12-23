@@ -1,3 +1,74 @@
+timeshift (26.11.3) adrien; urgency=medium
+
+  * l10n: Update translations
+
+ -- Clement Lefebvre <root@linuxmint.com>  Mon, 14 Dec 2026 13:15:18 +0000
+
+timeshift (26.11.2) adrien; urgency=medium
+
+  * l10n: Update translations
+
+ -- Clement Lefebvre <root@linuxmint.com>  Tue, 24 Nov 2026 16:31:19 +0000
+
+timeshift (26.11.1) adrien; urgency=medium
+
+  * l10n: Update translations
+
+ -- Clement Lefebvre <root@linuxmint.com>  Mon, 16 Nov 2026 13:50:54 +0000
+
+timeshift (26.11.0) adrien; urgency=medium
+
+  [ Riccardo Gagliarducci ]
+  * Update README.md (#526)
+
+  [ Michael Webster ]
+  * Silence the async script status write after TEMP_DIR is removed
+  * Exclude log files from rsync snapshots by default
+  * Device selection: Re-check the location status instead of leaving stale errors
+  * Restore: Resolve a LABEL= root fstab entry and stop failing silently
+
+  [ Luka ]
+  * dont abort on page change (#513)
+
+  [ Yannis Gerlach ]
+  * Tags as enum (#493)
+  * apply patch proposed in #570 by @michaelkory (#571)
+
+  [ FrostBird347 ]
+  * Ensure default filters take priority over user accounts (#547)
+  * [WIP] Keep local hardlinks (#546)
+
+  [ Pavel Řezníček ]
+  * AsyncTask: fix double-unref crash on teardown after completion (#552)
+
+  [ Clement Lefebvre ]
+  * l10n: Update POT
+  * Switch symbolic icons to XSI
+  * Switch fullcolor icons to XSI
+  * Remove unused class
+  * ui: Move settings/wizard into burger menu
+  * l10n: Update POT
+
+ -- Clement Lefebvre <root@linuxmint.com>  Fri, 13 Nov 2026 12:20:46 +0000
+
+timeshift (26.09.0) adrien; urgency=medium
+
+  [ Michael Webster ]
+  * .github/workflows: Add generate-test-packages trigger.
+  * .github: Add stale workflow.
+
+  [ Yannis Gerlach ]
+  * add io_nice for background rsync tasks (#492)
+  * add comment about the deletion policy (#505)
+  * always drop priviledges when opening a directory (#518)
+  * Pause snapshots (#498)
+  * main window: Fix title (#535)
+
+  [ biggestcookie ]
+  * MainWindow.vala: Change 'snasphots' typo to 'snapshots' (#507)
+
+ -- Clement Lefebvre <root@linuxmint.com>  Mon, 21 Sep 2026 19:06:05 +0100
+
 timeshift (25.12.4) zena; urgency=medium
 
   * l10n: Update translations

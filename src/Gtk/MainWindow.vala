@@ -42,8 +42,6 @@ class MainWindow : Gtk.Window{
 	private Gtk.ToolButton btn_restore;
 	private Gtk.ToolButton btn_delete_snapshot;
 	private Gtk.ToolButton btn_browse_snapshot;
-	private Gtk.ToolButton btn_settings;
-	private Gtk.ToolButton btn_wizard;
 
 	private SnapshotListBox snapshot_list_box;
 	
@@ -70,7 +68,7 @@ class MainWindow : Gtk.Window{
 
 		log_debug("MainWindow: MainWindow()");
 		
-		this.title = AppName;
+		this.title = "Timeshift";
         this.window_position = WindowPosition.CENTER;
         this.modal = true;
         this.set_default_size (def_width, def_height);
@@ -90,7 +88,6 @@ class MainWindow : Gtk.Window{
 
         if (App.live_system()){
 			btn_backup.sensitive = false;
-			btn_settings.sensitive = false;
 		}
 
 		tmr_init = Timeout.add(100, init_delayed);
@@ -117,7 +114,7 @@ class MainWindow : Gtk.Window{
 		refresh_all();
 
 		if (App.first_run){
-			btn_wizard_clicked();
+			show_setup_wizard();
 		}
 
 		log_debug("MainWindow(): init_delayed(): exit");
@@ -133,7 +130,7 @@ class MainWindow : Gtk.Window{
 		toolbar.get_style_context().add_class(Gtk.STYLE_CLASS_PRIMARY_TOOLBAR);
 		vbox_main.add(toolbar);
 
-        Gtk.Image img = new Gtk.Image.from_icon_name("document-save-symbolic", Gtk.IconSize.LARGE_TOOLBAR);
+        Gtk.Image img = new Gtk.Image.from_icon_name("xsi-document-save-symbolic", Gtk.IconSize.LARGE_TOOLBAR);
 		btn_backup = new Gtk.ToolButton (img, null);
 		btn_backup.is_important = true;
 		btn_backup.label = _("Create");
@@ -143,7 +140,7 @@ class MainWindow : Gtk.Window{
         btn_backup.clicked.connect (create_snapshot);
 
 		//btn_restore
-        img = new Gtk.Image.from_icon_name("document-open-recent-symbolic", Gtk.IconSize.LARGE_TOOLBAR);
+        img = new Gtk.Image.from_icon_name("xsi-document-open-recent-symbolic", Gtk.IconSize.LARGE_TOOLBAR);
 		btn_restore = new Gtk.ToolButton (img, null);
 		btn_restore.is_important = true;
 		btn_restore.label = _("Restore");
@@ -153,7 +150,7 @@ class MainWindow : Gtk.Window{
 		btn_restore.clicked.connect (btn_restore_clicked);
 
 		//btn_delete_snapshot
-		img = new Gtk.Image.from_icon_name("edit-delete-symbolic", Gtk.IconSize.LARGE_TOOLBAR);
+		img = new Gtk.Image.from_icon_name("xsi-edit-delete-symbolic", Gtk.IconSize.LARGE_TOOLBAR);
 		btn_delete_snapshot = new Gtk.ToolButton (img, null);
 		btn_delete_snapshot.is_important = true;
 		btn_delete_snapshot.label = _("Delete");
@@ -163,7 +160,7 @@ class MainWindow : Gtk.Window{
         btn_delete_snapshot.clicked.connect (delete_selected);
         
 	    //btn_browse_snapshot
-        img = new Gtk.Image.from_icon_name("folder-symbolic", Gtk.IconSize.LARGE_TOOLBAR);
+        img = new Gtk.Image.from_icon_name("xsi-folder-symbolic", Gtk.IconSize.LARGE_TOOLBAR);
 		btn_browse_snapshot = new Gtk.ToolButton (img, null);
 		btn_browse_snapshot.is_important = true;
 		btn_browse_snapshot.label = _("Browse");
@@ -171,26 +168,6 @@ class MainWindow : Gtk.Window{
         toolbar.add(btn_browse_snapshot);
 
         btn_browse_snapshot.clicked.connect (browse_selected);
-
-        //btn_settings
-        img = new Gtk.Image.from_icon_name("preferences-system-symbolic", Gtk.IconSize.LARGE_TOOLBAR);
-		btn_settings = new Gtk.ToolButton (img, null);
-		btn_settings.is_important = true;
-		btn_settings.label = _("Settings");
-		btn_settings.set_tooltip_text (_("Settings"));
-        toolbar.add(btn_settings);
-
-        btn_settings.clicked.connect (btn_settings_clicked);
-
-        //btn_wizard
-        img = new Gtk.Image.from_icon_name("emblem-default-symbolic", Gtk.IconSize.LARGE_TOOLBAR);
-		btn_wizard = new Gtk.ToolButton (img, null);
-		btn_wizard.is_important = true;
-		btn_wizard.label = _("Wizard");
-		btn_wizard.set_tooltip_text (_("Settings wizard"));
-        toolbar.add(btn_wizard);
-
-        btn_wizard.clicked.connect (btn_wizard_clicked);
 
 		// TODO: replace gtk icon names with desktop-neutral names
 		
@@ -201,7 +178,7 @@ class MainWindow : Gtk.Window{
 		toolbar.add (separator);
 
 		//btn_hamburger
-        img = new Gtk.Image.from_icon_name("open-menu-symbolic", Gtk.IconSize.LARGE_TOOLBAR);
+        img = new Gtk.Image.from_icon_name("xsi-open-menu-symbolic", Gtk.IconSize.LARGE_TOOLBAR);
 		var button = new Gtk.ToolButton (img, null);
 		button.label = _("Menu");
 		button.set_tooltip_text (_("Open Menu"));
@@ -361,6 +338,19 @@ class MainWindow : Gtk.Window{
 
 		Gtk.MenuItem menu_item = null;
 
+		// settings
+		menu_item = create_menu_item(_("Settings"));
+		menu_item.sensitive = !App.live_system();
+		menu_extra.append(menu_item);
+		menu_item.activate.connect(show_settings);
+
+		// setup wizard
+		menu_item = create_menu_item(_("Setup Wizard"));
+		menu_extra.append(menu_item);
+		menu_item.activate.connect(show_setup_wizard);
+
+		menu_extra.append(new Gtk.SeparatorMenuItem());
+
 		if (!App.live_system()){
 			// app logs
 			menu_item = create_menu_item(_("View TimeShift Logs"));
@@ -372,12 +362,12 @@ class MainWindow : Gtk.Window{
 			menu_extra.append(menu_item);
 
 			Gtk.Menu? menu_pause = new Gtk.Menu();
-			Gtk.MenuItem? menu_pause_item = create_menu_item(_("Unpause"));
+			Gtk.MenuItem? menu_pause_item = create_menu_item(_("Resume"));
 			menu_pause_item.activate.connect(() => App.unpause_snapshots());
 			menu_pause_item.sensitive = App.snapshots_paused;
 			menu_pause.append(menu_pause_item);
 
-			menu_pause_item = create_menu_item(_("Pause until shutdown"));
+			menu_pause_item = create_menu_item(_("Pause Until Shutdown"));
 			menu_pause_item.activate.connect(() => App.pause_snapshots_for_this_boot());
 			menu_pause.append(menu_pause_item);
 
@@ -478,7 +468,7 @@ class MainWindow : Gtk.Window{
 				
 				if (response == Gtk.ResponseType.YES){
 					this.delete_event.connect(on_delete_event); // reconnect this handler
-					btn_wizard_clicked(); // open wizard
+					show_setup_wizard(); // open wizard
 					return true; // keep window open
 				}
 				else{
@@ -860,12 +850,9 @@ class MainWindow : Gtk.Window{
 		});
 	}
 
-	private void btn_settings_clicked(){
+	private void show_settings(){
 
-		log_debug("MainWindow: btn_settings_clicked()");
-		
-		btn_settings.sensitive = false;
-		btn_wizard.sensitive = false;
+		log_debug("MainWindow: show_settings()");
 
 		this.hide();
 
@@ -874,18 +861,13 @@ class MainWindow : Gtk.Window{
 		var win = new SettingsWindow();
 		win.set_transient_for(this);
 		win.destroy.connect(()=>{
-			btn_settings.sensitive = true;
-			btn_wizard.sensitive = true;
 			settings_changed(btrfs_mode_prev);
 		});
 	}
 
-	private void btn_wizard_clicked(){
+	private void show_setup_wizard(){
 
-		log_debug("MainWindow: btn_wizard_clicked()");
-		
-		btn_settings.sensitive = false;
-		btn_wizard.sensitive = false;
+		log_debug("MainWindow: show_setup_wizard()");
 
 		this.hide();
 		
@@ -894,8 +876,6 @@ class MainWindow : Gtk.Window{
 		var win = new SetupWizardWindow();
 		win.set_transient_for(this);
 		win.destroy.connect(()=>{
-			btn_settings.sensitive = true;
-			btn_wizard.sensitive = true;
 			settings_changed(btrfs_mode_prev);
 		});
 	}
@@ -964,9 +944,9 @@ class MainWindow : Gtk.Window{
 
 		if (App.repo.has_snapshots()){
 			string sys_uuid = (App.sys_root == null) ? "" : App.sys_root.uuid;
-			var last_snapshot = App.repo.get_latest_snapshot("", sys_uuid);
+			var last_snapshot = App.repo.get_latest_snapshot(0, sys_uuid);
 			last_snapshot_date = (last_snapshot == null) ? null : last_snapshot.date;
-			var oldest_snapshot = App.repo.get_oldest_snapshot("", sys_uuid);
+			var oldest_snapshot = App.repo.get_oldest_snapshot(0, sys_uuid);
 			oldest_snapshot_date = (oldest_snapshot == null) ? null : oldest_snapshot.date;
 		}
 

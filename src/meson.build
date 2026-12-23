@@ -21,6 +21,7 @@ sources_core = files([
   'Core/Snapshot.vala',
   'Core/SnapshotRepo.vala',
   'Core/Subvolume.vala',
+  'Core/Tags.vala',
 ])
 
 sources_utility = files([
@@ -67,7 +68,6 @@ sources_gtk = files([
   'Gtk/ExcludeAppsBox.vala',
   'Gtk/ExcludeBox.vala',
   'Gtk/ExcludeListSummaryWindow.vala',
-  'Gtk/ExcludeMessageWindow.vala',
   'Gtk/FinishBox.vala',
   'Gtk/MainWindow.vala',
   'Gtk/MiscBox.vala',
