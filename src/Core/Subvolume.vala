@@ -188,10 +188,7 @@ public class Subvolume : GLib.Object{
 				}
 
                 log_debug("Rescanning quotas...");
-                while (exec_sync("btrfs quota rescan %s".printf(mount_path), out std_out, out std_err) != 0) {
-                    log_debug("Still rescanning quotas... %s".printf(std_err));
-                    sleep(1000);
-                }
+                rescan_quotas();
 
 				// Check if qgroup still exists before trying to destroy it.
 				// The qgroup may have been auto-destroyed when the subvolume was deleted.
@@ -219,10 +216,7 @@ public class Subvolume : GLib.Object{
 				}
 
                 log_debug("Rescanning quotas (post)...");
-                while (exec_sync("btrfs quota rescan %s".printf(mount_path), out std_out, out std_err) != 0) {
-                    log_debug("Still rescanning quotas (post)... %s".printf(std_err));
-                    sleep(1000);
-                }
+                rescan_quotas();
 
                 log_debug("Final sync (post)...");
                 while (exec_sync("btrfs subvolume sync %s".printf(mount_path), out std_out, out std_err) != 0) {
@@ -234,6 +228,24 @@ public class Subvolume : GLib.Object{
 		}
 
 		return true;
+	}
+
+	private void rescan_quotas(){
+
+		string std_out, std_err;
+
+		while (exec_sync("btrfs quota rescan %s".printf(mount_path), out std_out, out std_err) != 0) {
+
+			// Only wait for a rescan that is already running. Other errors don't go away
+			// by retrying, e.g. simple quotas don't support rescans.
+			if (!std_err.contains("in progress")) {
+				log_debug("Could not rescan quotas: %s".printf(std_err));
+				return;
+			}
+
+			log_debug("Still rescanning quotas... %s".printf(std_err));
+			sleep(1000);
+		}
 	}
 
 	public bool restore(){
