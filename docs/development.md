@@ -27,6 +27,19 @@ libjson-glib-dev \
 libxapp-dev
 ``` 
 
+If you are using openSUSE, you can install them with:
+
+```bash
+sudo zypper install meson \
+help2man \
+gettext-tools \
+vala \
+vte-devel \
+libgee-devel \
+json-glib-devel \
+libxapp-devel
+```
+
 ## Building and Installing 
 
 ### Step 1. Clone the Timeshift repository

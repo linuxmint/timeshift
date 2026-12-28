@@ -171,6 +171,12 @@ sudo dnf update
 sudo dnf install timeshift
 ```
 
+### openSUSE
+
+```sh
+sudo zypper install timeshift
+```
+
 ### Arch
 
 ```sh
@@ -194,6 +200,10 @@ Run the following command in a terminal window:
 or
 
     sudo dnf remove timeshift
+
+or
+
+    sudo zypper remove timeshift
 
 or
 
