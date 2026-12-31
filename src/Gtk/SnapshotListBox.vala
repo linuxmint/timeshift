@@ -551,11 +551,7 @@ class SnapshotListBox : Gtk.Box{
 			}
 		}
 
-		if (event != null) {
-			menu_snapshots.popup (null, null, null, event.button, event.time);
-		} else {
-			menu_snapshots.popup (null, null, null, 0, Gtk.get_current_event_time());
-		}
+		menu_snapshots.popup_at_pointer (event);
 		
 		return true;
 	}

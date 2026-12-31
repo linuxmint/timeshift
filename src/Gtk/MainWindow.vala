@@ -185,7 +185,7 @@ class MainWindow : Gtk.Window{
 		toolbar.add(button);
 
         // click event
-		button.clicked.connect(() => menu_extra_popup());
+		button.clicked.connect(() => menu_extra_popup(button));
 	}
 
 	private void init_ui_snapshot_list(){
@@ -331,7 +331,7 @@ class MainWindow : Gtk.Window{
 		// TODO: low: refresh device list automatically when a device is plugged in
 	}
 	
-    private bool menu_extra_popup(){
+    private bool menu_extra_popup(Gtk.Widget button){
 
 		Gtk.Menu? menu_extra = new Gtk.Menu();
 		menu_extra.reserve_toggle_size = false;
@@ -397,7 +397,7 @@ class MainWindow : Gtk.Window{
 		
 		menu_extra.show_all();
 
-		menu_extra.popup (null, null, null, 0, Gtk.get_current_event_time());
+		menu_extra.popup_at_widget (button, Gdk.Gravity.SOUTH_EAST, Gdk.Gravity.NORTH_EAST, null);
 
 		return true;
 	}
